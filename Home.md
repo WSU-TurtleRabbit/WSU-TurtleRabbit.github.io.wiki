@@ -4,7 +4,7 @@
 The main aim of our RoboCup project is to compete in the RoboCup Small Size League (SSL) with a team of autonomous robots.
 
 ## Scope
-Our philosophy in approaching the competition is based on simplicity and transparency, and to lower the barrier to entry for new teams by offering an open-source blueprint that can be replicated. 
+Our philosophy in approaching the competition is based on simplicity and transparency, and to lower the barrier to entry for new teams by offering an open-source blueprint that can be replicated easily.
 
 
 ## Current Status
