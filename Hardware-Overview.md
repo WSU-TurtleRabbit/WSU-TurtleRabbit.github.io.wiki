@@ -1,10 +1,29 @@
-## Hardware Overview - The Moteus Motor Controller
+## Hardware Overview - The Moteus Brushless Motor Controller
 
-This section will give a brief overview of the Moteus motor controller, followed by instructions on setting up the motor controller and operating it with simple commands. This guide is geared not only as a reference, but also a practical guide for future club members and anyone interested in replicating our motor control system.
+This section will give a brief overview of the Moteus motor controller, followed by instructions on setting up the motor controller and operating it with simple commands. This guide is geared not only as a reference, but also a practical guide for future club members and anyone interested in replicating our motor control system. 
 
-The Moteus controller is well-supported by Python and C++ libraries on its GitHub repository, and can be installed readily on a Raspberry Pi with the following command: 
+The Turtle-Rabbit drive-train is powered by four Moteus controllers, each controlling a motor encased in a CNC-machined aluminium omniwheel (as of the time of writing this). We opted for the moteus controller for both logistical reasons as well as its accessibility, given that it is well-supported by Python and C++ libraries on its GitHub repository. It is also easily installed on the Raspberry Pi OS, making it an ideal controller for beginners. 
+
+## Requirements
+
+### Hardware Requirements
+- Raspberry Pi 
+- Moteus developer kit
+
+### Skills
+- Basic understanding of Linux command line (or start learning with this guide)
+- Basic familiarity with Python programming
+
+_*Note: Some of the initial setup information, such as the installation commands for Raspberry Pi OS, may be a repetition from the [official Moteus documentation](https://github.com/mjbots/moteus/blob/main/docs/getting_started.md). We include it here for completeness*_
+
+This guide assumes that you are starting with a moteus developer kit provided by mjbots. The developer kit is an ideal playground for your initial introduction to moteus, and consists of a single moteus board with a brushless motor. We will run through the installation of the moteus python library, initial calibration of the motor, and the sending of basic commands. The moteus library can be installed with only the following command:
 
 ```bash
 pip3 install moteus
 ```
+
+
+
+
+
 
