@@ -13,8 +13,9 @@ We aim for simplicity and transparency in our approach to the RoboCup SSL compet
 As a newly initiated project, we are in the process of hardware selection and initial software development.
 
 ## Table of Contents
-- [Getting Started](wiki/Getting-Started)
-- [Hardware Overview](wiki/Hardware-Overview)
-  - [Motor Controllers](wiki/Hardware-Overview---Motor-Controllers)
-- [Software Overview](wiki/Software-Overview)
+- [Getting Started](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Getting-Started)
+- [Hardware Overview](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Hardware-Overview)
+  - [Motor Controllers](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Hardware-Overview-%E2%80%90-Motor-Controllers)
+- [Software Overview](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Software-Overview)
+
 
