@@ -1,6 +1,6 @@
 ## Hardware Overview - The Moteus Brushless Motor Controller
 
-This section will give a brief overview of the Moteus motor controller, followed by instructions on setting up the motor controller and operating it with simple commands. This guide is geared not only as a reference, but also a practical guide for future club members and anyone interested in replicating our motor control system. 
+This section will give a brief overview of the Moteus motor controller, followed by instructions on setting up the motor controller and operating it with simple commands. This guide is intended to be a reference and practical guide for future club members and anyone interested in replicating our motor control system. 
 
 The Turtle-Rabbit drive-train is powered by four Moteus controllers, each controlling a motor encased in a CNC-machined aluminium omniwheel (as of the time of writing this). We opted for the moteus controller for both logistical reasons as well as its accessibility, given that it is well-supported by Python and C++ libraries on its GitHub repository. It is also easily installed on the Raspberry Pi OS, making it an ideal controller for beginners. 
 
