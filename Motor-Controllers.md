@@ -1,4 +1,4 @@
-## Hardware Overview - The Moteus Brushless Motor Controller
+## Motor Controllers
 
 This section will give a brief overview of the Moteus motor controller, followed by instructions on setting up the motor controller and operating it with simple commands. This guide is intended to be a reference and practical guide for future club members and anyone interested in replicating our motor control system. 
 
