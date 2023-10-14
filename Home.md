@@ -3,9 +3,9 @@
 ## Objective
 Our goal is to compete in the RoboCup Small Size League (SSL) using a team of autonomous robots.
 
-
 ## Scope
-Our philosophy in approaching the competition is based on simplicity and transparency, and to lower the barrier to entry for new teams by providing an open-source blueprint that can be replicated easily.
+We aim for simplicity and transparency in our approach to the RoboCup SSL competition. Our project serves as an easily replicable, open-source blueprint to help new teams enter the field.
+
 
 
 ## Current Status
