@@ -15,4 +15,6 @@ As a newly initiated project, we are in the process of hardware selection and in
 ## Table of Contents
 - [Getting Started](wiki/Getting-Started)
 - [Hardware Overview](wiki/Hardware-Overview)
+  - [Motor Controllers](wiki/Hardware-Overview---Motor-Controllers)
 - [Software Overview](wiki/Software-Overview)
+
