@@ -18,10 +18,20 @@ _*Note: Some of the initial setup information, such as the installation commands
 
 This guide assumes that you are starting with a moteus developer kit provided by mjbots. The developer kit is an ideal playground for your initial introduction to moteus, and consists of a single moteus board with a brushless motor. However, the process is basically the same with any moteus controller. 
 
-We will run through the installation of the moteus python library, initial calibration of the motor, and the sending of basic commands. The moteus library can be installed with only the following command:
+## Raspberry Pi Installation
+
+We will run through the installation of the moteus python library, initial calibration of the motor, and the sending of basic commands. Open the terminal on your Raspberry Pi OS, then install the moteus library with the following command:
 
 ```bash
 pip3 install moteus
 ```
+
+## Installing and Using tview
+
+tview is a graphical application that will allow you to configure settings in the controller's persistent storage. For example, to remove position restrictions that restrict the movement of the motor within a range of -1 <= x <= 1
+
+
+
+
 
 
