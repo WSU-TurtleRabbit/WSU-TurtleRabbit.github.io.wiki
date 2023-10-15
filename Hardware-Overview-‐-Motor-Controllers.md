@@ -1,6 +1,6 @@
 ## Moteus Brushless Controller
 
-The first section of this document will give a quick set of instructions on setting up and programming the moteus controller. The second section will explain those steps in detail. 
+The first section of this document will give a quick set of instructions for setting up and programming the moteus controller. The second section will explain those steps in detail. 
 
 ### Official Documentation
 
