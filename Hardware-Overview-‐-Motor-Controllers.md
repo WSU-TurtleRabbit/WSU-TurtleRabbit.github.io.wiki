@@ -34,6 +34,7 @@ Type the following commands in the terminal:
    `conf write`  
 
 6. **Send Commands in tview:**  
+   In tview:  
    `d pos <pos> <vel> <max_torque>`  
    Also:  
    `d pos <pos> <vel> <max_torque> [options...]`
