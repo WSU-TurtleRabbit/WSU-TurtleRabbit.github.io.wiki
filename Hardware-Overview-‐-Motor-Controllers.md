@@ -8,7 +8,7 @@ The Turtle-Rabbit drive-train is powered by four Moteus controllers, each contro
 
 ### Hardware Requirements
 - Raspberry Pi 
-- Moteus developer kit
+- Moteus developer kit (or any moteus controller)
 
 ### Skills
 - Basic understanding of Linux command line (or start learning with this guide)
@@ -16,7 +16,9 @@ The Turtle-Rabbit drive-train is powered by four Moteus controllers, each contro
 
 _*Note: Some of the initial setup information, such as the installation commands for Raspberry Pi OS, may be a repetition of the [official moteus documentation](https://github.com/mjbots/moteus/blob/main/docs/getting_started.md). We include it here for completeness*_
 
-This guide assumes that you are starting with a moteus developer kit provided by mjbots. The developer kit is an ideal playground for your initial introduction to moteus, and consists of a single moteus board with a brushless motor. We will run through the installation of the moteus python library, initial calibration of the motor, and the sending of basic commands. The moteus library can be installed with only the following command:
+This guide assumes that you are starting with a moteus developer kit provided by mjbots. The developer kit is an ideal playground for your initial introduction to moteus, and consists of a single moteus board with a brushless motor. However, the process is basically the same with any moteus controller. 
+
+We will run through the installation of the moteus python library, initial calibration of the motor, and the sending of basic commands. The moteus library can be installed with only the following command:
 
 ```bash
 pip3 install moteus
