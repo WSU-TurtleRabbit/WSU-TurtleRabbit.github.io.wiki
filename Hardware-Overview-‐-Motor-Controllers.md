@@ -10,7 +10,7 @@ The first section of this document will give a quick set of instructions on sett
 - Moteus brushless controller
 - Internet connection (WSU students: use your iPhone hotspot)
 
-## Quick Instruction List
+## Quick Reference Guide
 
 Type the following commands in the terminal:
 
