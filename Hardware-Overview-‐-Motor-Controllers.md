@@ -18,7 +18,7 @@ This document will first give a concise list of instructions to install the mote
 2. **Install moteus Library**:  
    Execute `pip3 install moteus`.
 
-3. **Install tview**:
+3. **Install tview**:  
    `sudo apt install python3-pyside2* python3-serial python3-can python3-matplotlib python3-qtconsole`  
    `sudo pip3 install asyncqt importlib_metadata pyelftools`  
    `sudo pip3 install --no-deps moteus moteus_gui`  
