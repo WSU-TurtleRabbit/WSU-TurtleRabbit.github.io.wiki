@@ -28,7 +28,8 @@ pip3 install moteus
 
 ## Installing and Using tview
 
-tview is a graphical application that will allow you to configure settings in the controller's persistent storage. For example, to remove position restrictions that restrict the movement of the motor within a range of -1 <= x <= 1
+tview is a graphical application that will allow you to configure settings in the controller's persistent storage. You will need it to remove default restrictions. 
+
 
 
 
