@@ -37,6 +37,13 @@ Type the following commands in the terminal:
    `d pos <pos> <vel> <max_torque>`  
    Also:  
    `d pos <pos> <vel> <max_torque> [options...]`
+
+   ### Python moteus Library
+
+1. **Import Libraries**
+   `import moteus`  
+   `import math`  
+   `import asyncio`  
    
 
    
