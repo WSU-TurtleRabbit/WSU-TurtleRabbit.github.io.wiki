@@ -1,6 +1,6 @@
 ## Moteus Brushless Controller
 
-This document will first give a concise list of instructions to install the moteus library on Raspberry Pi OS for those who need a quick reference. It will then explain the steps in further detail. 
+The first section of this document will give a quick set of instructions on setting up and programming the moteus controller. The second section will explain those steps in detail. 
 
 
 ## Requirements
