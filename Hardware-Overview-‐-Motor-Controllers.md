@@ -24,6 +24,17 @@ Type the following commands in the terminal:
    `sudo pip3 install asyncqt importlib_metadata pyelftools`  
    `sudo pip3 install --no-deps moteus moteus_gui`  
 
+4. **Calibrate Controller**:
+   `python3 -m moteus.moteus_tool --target 1 --calibrate`  
+
+5. **Remove Position Limits**:
+   In tview, execute:  
+   `conf set servopos.position_min nan`  
+   `conf set servopos.position_max nan`  
+   `conf write`  
+   `
+   `
+
 
 
 
