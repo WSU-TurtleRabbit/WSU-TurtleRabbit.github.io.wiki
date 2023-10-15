@@ -12,11 +12,13 @@ The first section of this document will give a quick set of instructions on sett
 
 ## Quick Instruction List
 
+Type the following commands in the terminal:
+
 1. **Update Package List**:  
-   Run `sudo apt update` in the terminal.
+   `sudo apt update`  
    
 2. **Install moteus Library**:  
-   Execute `pip3 install moteus`.
+   `pip3 install moteus`  
 
 3. **Install tview**:  
    `sudo apt install python3-pyside2* python3-serial python3-can python3-matplotlib python3-qtconsole`  
