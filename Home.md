@@ -4,7 +4,7 @@
 Our goal is to compete in the RoboCup Small Size League (SSL) with a team of autonomous robots.
 
 ## About This Wiki
-This wiki serves as a comprehensive yet accessible guide to building our RoboCup project. While we are competitive, we also intend to contribute to the community by providing an open-source blueprint for success in the SSL. Whether you're a new WSU student looking for guidance or team seeking specific technical details, you'll find practical insights here.
+This wiki serves as a comprehensive yet accessible guide to building our RoboCup project. While we are competitive, we also intend to contribute to the community by providing an open-source blueprint for success in the SSL. Whether you're a new WSU student looking for guidance or a team seeking specific technical details, you'll find practical insights here.
 
 ## Our Approach
 With an aim for simplicity and transparency, our approach to the RoboCup SSL competition is designed to make the project easily replicable.
