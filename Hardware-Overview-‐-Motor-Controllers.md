@@ -47,18 +47,11 @@ Type the following commands in the terminal:
    `import asyncio`  
 
 2. **Define Asynchronous Function**:  
-  ```python
-  async def main():
-      c = moteus.Controller(id=1)  # Initialize the controller with ID=1
-      await c.set_stop()  # Send stop command
-
-   
-
-
-
-
-
-
+   ```python
+   async def main():
+       c = moteus.Controller(id=1)  # Initialize the controller with ID=1
+       await c.set_stop()  # Send stop command
+   ```
 
 
 
