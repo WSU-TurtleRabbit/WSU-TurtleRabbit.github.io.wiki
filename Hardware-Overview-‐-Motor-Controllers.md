@@ -41,7 +41,7 @@ Type the following commands in the terminal:
    `conf set servopos.position_max nan`  
    `conf write`  
 
-6. **Send Commands in tview:**  
+6. **Send Commands in tview (optional):**  
    In tview:  
    `d pos <pos> <vel> <max_torque>`  
    Also:  
