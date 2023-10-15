@@ -2,6 +2,14 @@
 
 The first section of this document will give a quick set of instructions on setting up and programming the moteus controller. The second section will explain those steps in detail. 
 
+## Official Documentation
+
+- [Raspberry Pi Installation](https://github.com/mjbots/moteus/blob/main/docs/raspberry_pi.md)
+- [Reference Manual](https://github.com/mjbots/moteus/blob/main/docs/reference.md)
+- [Python Examples](https://github.com/mjbots/moteus/tree/main/lib/python/examples)
+- [Python Library Source Code](https://github.com/mjbots/moteus/blob/main/lib/python/moteus/moteus.py)
+
+
 
 ## Requirements
 
