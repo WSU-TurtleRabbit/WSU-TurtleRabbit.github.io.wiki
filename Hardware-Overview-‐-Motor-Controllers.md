@@ -19,7 +19,7 @@ The first section of this document will give a quick set of instructions for set
 
 ## Quick Reference Guide
 
-### Installation of moteus:
+### Installing Moteus
 
 Type the following commands in the terminal:
 
@@ -49,7 +49,7 @@ Type the following commands in the terminal:
    Also:  
    `d pos <pos> <vel> <max_torque> [options...]`
 
-   ### Python Moteus Library:  
+   ### Python Moteus Library  
 
 1. **Import Libraries**:  
    `import moteus`  
