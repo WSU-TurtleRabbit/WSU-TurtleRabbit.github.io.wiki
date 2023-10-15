@@ -49,7 +49,7 @@ Type the following commands in the terminal:
    Also:  
    `d pos <pos> <vel> <max_torque> [options...]`
 
-   ### Python moteus Library
+   ### Python Moteus Library:  
 
 1. **Import Libraries**:  
    `import moteus`  
