@@ -7,7 +7,7 @@ The first section of this document will give a quick set of instructions on sett
 
 - Raspberry Pi 
 - Moteus brushless controller
-- Internet connection (WSU students: use your iPhone hotspot)
+- Internet connection (WSU students: use iPhone hotspot)
 
 ## Quick Reference Guide
 
