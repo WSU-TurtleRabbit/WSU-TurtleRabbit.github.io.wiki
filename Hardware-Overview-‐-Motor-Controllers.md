@@ -11,7 +11,7 @@ The first section of this document will give a quick set of instructions on sett
 
 
 
-## Requirements
+### Requirements
 
 - Raspberry Pi 
 - Moteus brushless controller
