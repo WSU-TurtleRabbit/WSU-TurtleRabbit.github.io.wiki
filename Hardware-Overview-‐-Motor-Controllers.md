@@ -5,7 +5,6 @@ The first section of this document will give a quick set of instructions on sett
 
 ## Requirements
 
-### Hardware Requirements
 - Raspberry Pi 
 - Moteus brushless controller
 - Internet connection (WSU students: use your iPhone hotspot)
