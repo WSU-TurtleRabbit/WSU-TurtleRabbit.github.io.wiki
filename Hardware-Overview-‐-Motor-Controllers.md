@@ -23,7 +23,7 @@ The first section of this document will give a quick set of instructions for set
 
 ### Installing Moteus
 
-Type the following commands in the terminal:
+Enter the following commands in the terminal:
 
 1. **Update Package List**:  
    `sudo apt update`  
