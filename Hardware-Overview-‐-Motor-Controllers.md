@@ -55,15 +55,17 @@ Enter the following commands in the terminal:
 - [Simple Moteus Python Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
 1. **Import Libraries**:  
+   ```python
    `import moteus`  
    `import math`  
    `import asyncio`  # Needed for asynchronous functions  
+   ```
 
 2. **Define Asynchronous Function**:  
    ```python
-   async def main():
+   async def main():  
        c = moteus.Controller(id=1)  # Initialize the controller with ID=1
-       await c.set_stop()  # Send stop command
+       await c.set_stop()  # Send stop command (always send stop command, to clear motor of faults)
    ```
 
 
