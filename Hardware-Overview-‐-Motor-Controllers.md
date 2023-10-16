@@ -37,6 +37,7 @@ Enter the following commands in the terminal:
    `sudo pip3 install --no-deps moteus moteus_gui`  
 
 4. **Update Firmware (if necessary)**:  
+
    -**Download Firmware**: Download the latest Moteus firmware file, which should have a format like `YYYYMMDD-moteus-HASH.elf`
    
    -**Flash the firmware**:  
