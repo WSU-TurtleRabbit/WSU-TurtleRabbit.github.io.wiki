@@ -8,7 +8,7 @@ The first section of this document will give a quick set of instructions for set
 - [Reference Manual](https://github.com/mjbots/moteus/blob/main/docs/reference.md)
 - [Python Examples](https://github.com/mjbots/moteus/tree/main/lib/python/examples)
 - [Python Library Source Code](https://github.com/mjbots/moteus/blob/main/lib/python/moteus/moteus.py)
-## Official Video Tutorials
+### Official Video Tutorials
 - [Custom Power Cables](https://www.youtube.com/watch?v=f6WtDFWuxuQ&t=528s)
 - [Intro to pi3hat](https://www.youtube.com/watch?v=aJKB5TGMtuI)
 
