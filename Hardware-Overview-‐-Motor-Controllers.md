@@ -52,7 +52,7 @@ Enter the following commands in the terminal:
 
    ### Python Moteus Library  
 
-- [Simple Moteus Python Script (an example)](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
+- [Unofficial Example Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
 1. **Import Libraries**:  
    ```python
