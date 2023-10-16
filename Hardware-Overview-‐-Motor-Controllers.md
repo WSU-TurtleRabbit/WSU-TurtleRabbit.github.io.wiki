@@ -47,10 +47,10 @@ Enter the following commands in the terminal:
 
    -**Example of console log**:  
    ```bash
-   `eren@raspberrypi:~ $ python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-  
-   `1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf  
-   `Read ELF file version 0x00000105: 349532 bytes  
-   `Captured old config to /tmp/moteus-config-p5vmozhr.cfg  
+   eren@raspberrypi:~ $ python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-  
+   1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf  
+   Read ELF file version 0x00000105: 349532 bytes  
+   Captured old config to /tmp/moteus-config-p5vmozhr.cfg  
    ```
 
 5. **Calibrate Controller**:  
