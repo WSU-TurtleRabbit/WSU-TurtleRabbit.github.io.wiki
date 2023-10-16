@@ -75,19 +75,19 @@ Enter the following commands in the terminal:
 
 - [Unofficial Example Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
-1. **Import Libraries**:  
+1. **Send Velocity Command**:  
    ```python
-   import moteus  
-   import math  
-   import asyncio  # Needed for asynchronous functions  
-   ```
+   import moteus
+   import math
+   import asyncio 
 
-2. **Define Asynchronous Function**:  
-   ```python
-   async def main():  
-       c = moteus.Controller(id=1)  # Initialize the controller with ID=1
-       await c.set_stop()  # Send stop command (always send stop command, to clear motor of faults)
+   async def main(): #Define asynchronous function
+       c = moteus.Controller(id=1)
+       await c.set_stop() #Send stop command (always use this to clear motor of faults
+       while True: #Motor must receive command every 100 milliseconds
+           await c.set_position(position=math.nan, velocity=1, query=True) 
+           await asyncio.sleep(0.05)
+   asyncio.run(main())
    ```
-
 
 
