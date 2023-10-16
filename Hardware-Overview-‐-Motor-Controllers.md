@@ -8,6 +8,7 @@ The first section of this document will give a quick set of instructions for set
 - [Reference Manual](https://github.com/mjbots/moteus/blob/main/docs/reference.md)
 - [Python Examples](https://github.com/mjbots/moteus/tree/main/lib/python/examples)
 - [Python Library Source Code](https://github.com/mjbots/moteus/blob/main/lib/python/moteus/moteus.py)
+- [Latest Firmware Release](https://github.com/mjbots/moteus/releases)
 ### Official Video Tutorials
 - [Custom Power Cables](https://www.youtube.com/watch?v=f6WtDFWuxuQ&t=528s)
 - [Intro to pi3hat](https://www.youtube.com/watch?v=aJKB5TGMtuI)
@@ -31,20 +32,35 @@ Enter the following commands in the terminal:
    `pip3 install moteus`  
 
 3. **Install tview**:  
-   `sudo apt install python3-pyside2* python3-serial python3-can python3-matplotlib python3-qtconsole`  
+   `sudo apt install python3-pyside2* python3-serial python3-can python3-matplotlib python3-qtconsole`   
    `sudo pip3 install asyncqt importlib_metadata pyelftools`  
    `sudo pip3 install --no-deps moteus moteus_gui`  
 
-4. **Calibrate Controller**:  
+4. **Install Firmware (if necessary)**:  
+   Download the latest Moteus firmware file, which should have a format like `YYYYMMDD-moteus-HASH.elf`, from 
+   [https://github.com/mjbots/moteus/releases]  
+   Flash the firmware:  
+   `python3 -m moteus.moteus_tool --target [TARGET_ID] --flash [PATH_TO_ELF_FILE]`  
+   Real example of command:  
+   `python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf`  
+   Example of console log:  
+   ```bash
+   `eren@raspberrypi:~ $ python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-  
+   `1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf  
+   `Read ELF file version 0x00000105: 349532 bytes  
+   `Captured old config to /tmp/moteus-config-p5vmozhr.cfg  
+   ```
+
+5. **Calibrate Controller**:  
    `python3 -m moteus.moteus_tool --target 1 --calibrate`  
 
-5. **Remove Position Limits**:  
+6. **Remove Position Limits**:  
    In tview, execute:  
    `conf set servopos.position_min nan`  
    `conf set servopos.position_max nan`  
    `conf write`  
 
-6. **Send Commands in tview (optional):**  
+7. **Send Commands in tview (optional):**  
    In tview:  
    `d pos <pos> <vel> <max_torque>`  
    Also:  
