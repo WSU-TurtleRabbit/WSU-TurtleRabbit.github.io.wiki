@@ -56,9 +56,9 @@ Enter the following commands in the terminal:
 
 1. **Import Libraries**:  
    ```python
-   `import moteus`  
-   `import math`  
-   `import asyncio`  # Needed for asynchronous functions  
+   import moteus  
+   import math  
+   import asyncio  # Needed for asynchronous functions  
    ```
 
 2. **Define Asynchronous Function**:  
