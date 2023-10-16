@@ -12,7 +12,6 @@ The first section of this document will give a quick set of instructions for set
 - [Custom Power Cables](https://www.youtube.com/watch?v=f6WtDFWuxuQ&t=528s)
 - [Intro to pi3hat](https://www.youtube.com/watch?v=aJKB5TGMtuI)
 
-
 ### Requirements
 
 - Raspberry Pi 
@@ -52,6 +51,8 @@ Enter the following commands in the terminal:
    `d pos <pos> <vel> <max_torque> [options...]`
 
    ### Python Moteus Library  
+
+- [Simple Moteus Python Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
 1. **Import Libraries**:  
    `import moteus`  
