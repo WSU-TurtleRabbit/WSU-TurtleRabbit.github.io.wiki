@@ -54,7 +54,7 @@ Enter the following commands in the terminal:
    ```
 
 5. **Calibrate Controller**:  
-   First, make sure the motor can spin freely, then execute:
+   First, make sure the motor can spin freely, then execute:  
    `python3 -m moteus.moteus_tool --target 1 --calibrate`  
 
 6. **Remove Position Limits**:  
