@@ -37,12 +37,14 @@ Enter the following commands in the terminal:
    `sudo pip3 install --no-deps moteus moteus_gui`  
 
 4. **Install Firmware (if necessary)**:  
-   Download the latest Moteus firmware file, which should have a format like `YYYYMMDD-moteus-HASH.elf`, from 
-   [https://github.com/mjbots/moteus/releases]  
+   Download the latest Moteus firmware file, which should have a format like `YYYYMMDD-moteus-HASH.elf`
+   
    Flash the firmware:  
    `python3 -m moteus.moteus_tool --target [TARGET_ID] --flash [PATH_TO_ELF_FILE]`  
+
    Real example of command:  
    `python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf`  
+
    Example of console log:  
    ```bash
    `eren@raspberrypi:~ $ python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-  
