@@ -38,7 +38,8 @@ Enter the following commands in the terminal:
 
 4. **Update Firmware (if necessary)**:  
 
-   -**Download Firmware**: Download the latest Moteus firmware file, which should have a format like `YYYYMMDD-moteus-HASH.elf`
+   -**Download Firmware**: Download the latest Moteus firmware file, which should have a format like:  
+   `YYYYMMDD-moteus-HASH.elf`
    
    -**Flash the firmware**:  
    `python3 -m moteus.moteus_tool --target [TARGET_ID] --flash [PATH_TO_ELF_FILE]`  
