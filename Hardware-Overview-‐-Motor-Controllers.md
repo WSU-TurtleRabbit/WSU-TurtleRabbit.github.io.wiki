@@ -10,7 +10,7 @@ The first section of this document will give a quick set of instructions for set
 - [Python Library Source Code](https://github.com/mjbots/moteus/blob/main/lib/python/moteus/moteus.py)
 ## Official Video Tutorials
 - [Custom Power Cables](https://www.youtube.com/watch?v=f6WtDFWuxuQ&t=528s)
-- [pi3hat](https://www.youtube.com/watch?v=aJKB5TGMtuI)
+- [Intro to pi3hat](https://www.youtube.com/watch?v=aJKB5TGMtuI)
 
 
 ### Requirements
