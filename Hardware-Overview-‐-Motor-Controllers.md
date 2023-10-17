@@ -38,7 +38,7 @@ Execute these commands in the terminal:
   sudo apt update
   ```
    
-#### Install moteus Library 
+#### Install Moteus Library 
    ```bash
    pip3 install moteus 
    ``` 
@@ -66,11 +66,11 @@ Execute these commands in the terminal:
 > ```
 
 
-#### Real example of command    
+#### Real Example of Command    
    ```bash
    python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf   
    ```
-#### Example console log    
+#### Example Console Log    
    ```bash
    eren@raspberrypi:~ $ python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-  
    1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf  
@@ -78,7 +78,7 @@ Execute these commands in the terminal:
    Captured old config to /tmp/moteus-config-p5vmozhr.cfg  
    ```
 
-#### Calibrate Controller   
+#### Calibrate the Controller   
    First, make sure the motor can spin freely, then execute:  
    ```bash
    python3 -m moteus.moteus_tool --target 1 --calibrate  
@@ -103,7 +103,7 @@ Execute these commands in the terminal:
    d pos <pos> <vel> <max_torque> [options...]  
    ```
 
-   ### Python Snippets 
+   ### Python Fundamentals for Moteus
 
 - [Unofficial Example Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
