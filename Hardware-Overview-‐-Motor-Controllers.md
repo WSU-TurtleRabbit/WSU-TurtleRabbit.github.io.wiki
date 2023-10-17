@@ -8,7 +8,7 @@ If you are a WSU student, it's likely that the moteus boards will already have t
 
 To setup the moteus controller initially with the developer kit, clamp it down so that it doesn't leap from your desk when it moves abruptly (like a sudden stop). If using a chassis, make sure the motor can spin freely (place the robot on a box). 
 
-If it is your first time using the controller, we recommend using the fdcanusb data cable (JST PH-3 connector) and power cable (mains outlet cable with XT30 connector) to send commands to moteus. 
+If it's your first time using the controller, we recommend using the fdcanusb data cable (JST PH-3 connector) and power cable (mains outlet cable with XT30 connector) to send commands to moteus. 
 
 ### Official Documentation
 
