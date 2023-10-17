@@ -97,7 +97,9 @@ Execute these commands in the terminal:
    In tview: 
    ```bash 
    d pos <pos> <vel> <max_torque>  
-   Also:  
+   ```
+   For more options:  
+   ```bash
    d pos <pos> <vel> <max_torque> [options...]  
    ```
 
