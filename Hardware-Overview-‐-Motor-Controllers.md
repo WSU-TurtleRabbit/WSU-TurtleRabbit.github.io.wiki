@@ -115,7 +115,7 @@ Execute these commands in the terminal:
    async def main(): # Define asynchronous function
        c = moteus.Controller(id=1)
        await c.set_stop() # Send stop command (always use this to clear motor of faults)
-       while True: #Motor must receive command every 100 milliseconds
+       while True: # Motor must receive command every 100 milliseconds
            await c.set_position(position=math.nan, velocity=1, query=True) # 
            await asyncio.sleep(0.05) # Pauses shouldn't exceed 100 milliseconds
    asyncio.run(main())
