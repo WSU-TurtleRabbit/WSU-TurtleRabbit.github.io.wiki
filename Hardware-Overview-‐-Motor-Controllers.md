@@ -118,6 +118,7 @@ Execute these commands in the terminal:
            await c.set_position(position=math.nan, velocity=1, query=True) # 
            await asyncio.sleep(0.05) # Pauses cannot be more than 100 milliseconds
    asyncio.run(main())
+   # Use set_position(position=math.nan, velocity=x) in a loop to send a continuous velocity command
    ```
 
 
