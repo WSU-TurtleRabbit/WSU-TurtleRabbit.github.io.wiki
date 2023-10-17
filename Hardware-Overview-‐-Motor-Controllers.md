@@ -93,7 +93,7 @@ Execute these commands in the terminal:
    d pos <pos> <vel> <max_torque> [options...]  
    ```
 
-   ### Python Moteus Library  
+   ### Python Snippets 
 
 - [Unofficial Example Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
