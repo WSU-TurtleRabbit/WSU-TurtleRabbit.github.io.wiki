@@ -111,12 +111,12 @@ Execute these commands in the terminal:
    import math
    import asyncio 
 
-   async def main(): #Define asynchronous function
+   async def main(): # Define asynchronous function
        c = moteus.Controller(id=1)
-       await c.set_stop() #Send stop command (always use this to clear motor of faults)
+       await c.set_stop() # Send stop command (always use this to clear motor of faults)
        while True: #Motor must receive command every 100 milliseconds
-           await c.set_position(position=math.nan, velocity=1, query=True) 
-           await asyncio.sleep(0.05)
+           await c.set_position(position=math.nan, velocity=1, query=True) # 
+           await asyncio.sleep(0.05) # Pauses cannot be more than 100 milliseconds
    asyncio.run(main())
    ```
 
