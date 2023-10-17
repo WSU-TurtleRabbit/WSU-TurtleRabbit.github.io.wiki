@@ -38,16 +38,27 @@ Enter the following commands in the terminal:
 
 4. **Update Firmware (if necessary)**:  
 
-   -**Download Firmware**: Download the latest Moteus firmware file, which should have a format like:  
-   `YYYYMMDD-moteus-HASH.elf`
-   
-   -**Flash the firmware**:  
-   `python3 -m moteus.moteus_tool --target [TARGET_ID] --flash [PATH_TO_ELF_FILE]`  
+> **Quote from official documentation:**
+> 
+> - [Flashing and building firmware](https://github.com/mjbots/moteus/blob/main/docs/reference.md#flashing-and-building-firmware)  
+>   To build the moteus firmware, an x86-64 Ubuntu 20.04 or 22.04 system is required.
+> 
+> - [Flashing over CAN](https://github.com/mjbots/moteus/blob/main/docs/reference.md#flashing-over-can)  
+>   The latest firmware can be downloaded from: [moteus releases](https://github.com/mjbots/moteus/releases)
+> 
+> You need the file named `YYYYMMDD-moteus-HASH.elf` NOT the one named "bootloader".
+> 
+> Download that file and save it somewhere on your computer, then substitute its path in place of `path/to/file.elf` in the following command:
+> 
+> ```bash
+> python3 -m moteus.moteus_tool --target 1 --flash path/to/file.elf
+> ```
+> **[end quote]**
 
    -**Real example of command**:  
    `python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf`  
 
-   -**Example of console log**:  
+   -**Example console log**:  
    ```bash
    eren@raspberrypi:~ $ python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-  
    1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf  
