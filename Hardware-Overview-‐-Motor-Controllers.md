@@ -105,7 +105,7 @@ Execute these commands in the terminal:
 
 - [Unofficial Example Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
-#### Send Velocity Command    
+#### Send Velocity Command (single motor)  
    Use set_position(position=math.nan, velocity=x) in a loop to send a continuous velocity command:
    ```python
    import moteus
