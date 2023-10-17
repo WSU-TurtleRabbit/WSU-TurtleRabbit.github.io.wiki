@@ -1,6 +1,8 @@
 ## Moteus Brushless Controller Setup Guide
 
-The first section of this document will give a quick set of instructions for setting up and programming the moteus controller. The second section will explain those steps in detail. 
+### Introduction
+
+This guide will run through the initial setup of the moteus controller and its Python library. It will present syntax for sending commands in both velocity and position modes, printing the state of the controller, reading and writing individual registers (such as temperature or position) and will also go over operating the controller through pi3hat. It will also go through the PID-tuning heuristic provided by the official docs. 
 
 ### Official Documentation
 
