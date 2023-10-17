@@ -39,10 +39,7 @@ Enter the following commands in the terminal:
 4. **Update Firmware (if necessary)**:  
 
 > **Quote from official documentation:**
-> 
-> - [Flashing and building firmware](https://github.com/mjbots/moteus/blob/main/docs/reference.md#flashing-and-building-firmware)  
->   To build the moteus firmware, an x86-64 Ubuntu 20.04 or 22.04 system is required.
-> 
+
 > - [Flashing over CAN](https://github.com/mjbots/moteus/blob/main/docs/reference.md#flashing-over-can)  
 >   The latest firmware can be downloaded from: [moteus releases](https://github.com/mjbots/moteus/releases)
 > 
