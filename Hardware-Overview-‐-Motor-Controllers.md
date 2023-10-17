@@ -2,7 +2,7 @@
 
 ### Introduction
 
-This guide will run through the initial setup of a moteus controller and its Python library. It will present syntax for sending commands in both velocity and position modes, printing the state of the controller, reading and writing individual registers (such as temperature and position), and will go over operating the controller via the pi3hat. It will then describe the PID-tuning heuristic provided by the official documentation. 
+This guide will run through the initial setup of a moteus controller and its Python library. It will present syntax for sending commands in both velocity and position modes, printing the state of the controller, reading and writing individual registers (such as temperature and position), and will go over operating the controller via the pi3hat. It will also describe the PID-tuning heuristic provided by the official documentation. 
 
 If you are a WSU student, it's likely that the moteus boards will already have the firmware installed, and that the moteus library is installed on the Raspberry Pis. You should have the developer kit: a single motor on a stand. You should also have omnidirectional robots with multiple motors attached. If it is your first time using moteus, you might want to learn how to send commands to the motor with the developer kit before controlling multiple motors at once.
 
