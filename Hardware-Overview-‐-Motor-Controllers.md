@@ -23,22 +23,28 @@ The first section of this document will give a quick set of instructions for set
 
 ### Installing Moteus
 
-Enter the following commands in the terminal:
+Execute these commands in the terminal:
 
-1. **Update Package List**:  
-   `sudo apt update`  
+#### Update Package List 
+  ```bash
+  sudo apt update
+  ```
    
-2. **Install moteus Library**:  
-   `pip3 install moteus`  
+#### Install moteus Library 
+   ```bash
+   pip3 install moteus 
+   ``` 
+  
+#### Install tview 
+   ```bash
+   sudo apt install python3-pyside2* python3-serial python3-can python3-matplotlib python3-qtconsole   
+   sudo pip3 install asyncqt importlib_metadata pyelftools  
+   sudo pip3 install --no-deps moteus moteus_gui  
+   ```
 
-3. **Install tview**:  
-   `sudo apt install python3-pyside2* python3-serial python3-can python3-matplotlib python3-qtconsole`   
-   `sudo pip3 install asyncqt importlib_metadata pyelftools`  
-   `sudo pip3 install --no-deps moteus moteus_gui`  
+#### Update Firmware (if necessary) 
 
-4. **Update Firmware (if necessary)**:  
-
-> **Quote from official documentation:**
+> **Note: The following is quoted from the official documentation.**
 
 > - [Flashing over CAN](https://github.com/mjbots/moteus/blob/main/docs/reference.md#flashing-over-can)  
 >   The latest firmware can be downloaded from: [moteus releases](https://github.com/mjbots/moteus/releases)
@@ -50,12 +56,13 @@ Enter the following commands in the terminal:
 > ```bash
 > python3 -m moteus.moteus_tool --target 1 --flash path/to/file.elf
 > ```
-> **[end quote]**
 
-   -**Real example of command**:  
-   `python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf`  
 
-   -**Example console log**:  
+#### Real example of command    
+   ```bash
+   python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf   
+   ```
+#### Example console log    
    ```bash
    eren@raspberrypi:~ $ python3 -m moteus.moteus_tool --target 1 --flash ~/Downloads/20230926-moteus-  
    1f4a19554a2b99578cdf566ec5172ee7ddc8304f.elf  
@@ -63,27 +70,34 @@ Enter the following commands in the terminal:
    Captured old config to /tmp/moteus-config-p5vmozhr.cfg  
    ```
 
-5. **Calibrate Controller**:  
+#### Calibrate Controller   
    First, make sure the motor can spin freely, then execute:  
-   `python3 -m moteus.moteus_tool --target 1 --calibrate`  
+   ```bash
+   python3 -m moteus.moteus_tool --target 1 --calibrate  
+   ```
+ 
 
-6. **Remove Position Limits**:  
+#### Remove Position Limits    
    In tview, execute:  
-   `conf set servopos.position_min nan`  
-   `conf set servopos.position_max nan`  
-   `conf write`  
+   ```bash
+   conf set servopos.position_min nan  
+   conf set servopos.position_max nan  
+   conf write 
+   ``` 
 
-7. **Send Commands in tview (optional):**  
-   In tview:  
-   `d pos <pos> <vel> <max_torque>`  
+#### Send Commands in tview (optional)    
+   In tview: 
+   ```bash 
+   d pos <pos> <vel> <max_torque>  
    Also:  
-   `d pos <pos> <vel> <max_torque> [options...]`
+   d pos <pos> <vel> <max_torque> [options...]  
+   ```
 
    ### Python Moteus Library  
 
 - [Unofficial Example Script](https://github.com/WSU-TurtleRabbit/rabbit-code/blob/main/VelocityControl.py)
 
-1. **Send Velocity Command**:  
+#### Send Velocity Command    
    ```python
    import moteus
    import math
