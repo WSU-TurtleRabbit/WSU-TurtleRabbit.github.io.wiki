@@ -117,7 +117,7 @@ Execute these commands in the terminal:
        await c.set_stop() # Send stop command (always use this to clear motor of faults)
        while True: #Motor must receive command every 100 milliseconds
            await c.set_position(position=math.nan, velocity=1, query=True) # 
-           await asyncio.sleep(0.05) # Pauses cannot be more than 100 milliseconds
+           await asyncio.sleep(0.05) # Pauses shouldn't exceed 100 milliseconds
    asyncio.run(main())
    ```
 
