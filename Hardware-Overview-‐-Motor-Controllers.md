@@ -1,8 +1,14 @@
-## Moteus Brushless Controller Setup Guide
+## Moteus Brushless Controller Setup Guide - Raspberry Pi
 
 ### Introduction
 
-This guide will run through the initial setup of the moteus controller and its Python library. It will present syntax for sending commands in both velocity and position modes, printing the state of the controller, reading and writing individual registers (such as temperature or position) and will also go over operating the controller through pi3hat. It will also go through the PID-tuning heuristic provided by the official docs. 
+This guide will run through the initial setup of the moteus controller and its Python library. It will present syntax for sending commands in both velocity and position modes, printing the state of the controller, reading and writing individual registers (such as temperature or position) and will go over operating the controller through the pi3hat. It will then describe the PID-tuning heuristic provided by the official docs. 
+
+If you are a WSU student, it is likely that the moteus boards will already have the firmware installed, and that the moteus library is installed on the Raspberry Pis. You will also likely have both the developer kit, which is a single motor on a stand, additional to the robots with motors on the chassis. If it is your first time using moteus, it is ideal to learn how to send commands to the motor with the developer kit. The moteus board is the same, but the developer kit will be more convenient for learning.
+
+To setup the moteus controller initially with the developer kit, it is reccomended that you clamp it to a desk to ensure it doesn't jump around when it moves abruptly. If using the chassis, make sure that the motor you're setting up or experimenting with can spin freely (place the robot on a box). 
+
+If it is your first time using the controller, we recommend using the fdcanusb data cable which plugs into a USB port on the Raspberry Pi, and the JST PH-3 white connector on the moteus controller. The power cable will need to connect to the XT30 yellow connector on the controller. 
 
 ### Official Documentation
 
