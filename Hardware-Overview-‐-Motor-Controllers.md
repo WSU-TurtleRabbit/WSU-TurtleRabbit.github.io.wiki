@@ -134,7 +134,7 @@ Execute these commands in the terminal:
            await c.set_position(position=math.nan, velocity=1, query=True) 
 
            # Sleep for 50 milliseconds (should not exceed 100 milliseconds)
-           await asyncio.sleep(0.05) # Sleep for 50 milliseconds (should not exceed 100 milliseconds)
+           await asyncio.sleep(0.05)
 
    # Run the main asynchronous function
    asyncio.run(main())
