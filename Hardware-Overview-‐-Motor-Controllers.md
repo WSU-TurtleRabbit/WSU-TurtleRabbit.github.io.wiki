@@ -125,7 +125,7 @@ Execute these commands in the terminal:
        # Send stop command (always use this to clear motor of faults)
        await c.set_stop()
 
-       # Infinite loop to send commands to the motor (motor must receive a command every 100 milliseconds
+       # Infinite loop to send commands to the motor (motor must receive a command every 100 milliseconds)
        while True: 
 
            # Send a velocity command to the motor
