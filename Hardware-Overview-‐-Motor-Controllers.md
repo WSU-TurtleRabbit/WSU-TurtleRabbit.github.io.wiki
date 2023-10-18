@@ -93,7 +93,7 @@ Execute these commands in the terminal:
    conf write 
    ``` 
 
-#### Send Commands in tview (optional)    
+#### Send Commands in tview (in position mode) (optional)    
    In tview: 
    ```bash 
    d pos <pos> <vel> <max_torque>  
