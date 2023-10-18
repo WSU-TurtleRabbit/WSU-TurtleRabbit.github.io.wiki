@@ -128,10 +128,12 @@ Execute these commands in the terminal:
        # Infinite loop to send commands to the motor (motor must receive a command every 100 milliseconds
        while True: 
 
-       # Send a velocity command to the motor
-       # position=math.nan implies that we are not controlling position
-       # velocity=1 sets the motor to 1 revolution per second
+           # Send a velocity command to the motor
+           # position=math.nan implies that we are not controlling position
+           # velocity=1 sets the motor to 1 revolution per second
            await c.set_position(position=math.nan, velocity=1, query=True) 
+
+           # Sleep for 50 milliseconds (should not exceed 100 milliseconds)
            await asyncio.sleep(0.05) # Sleep for 50 milliseconds (should not exceed 100 milliseconds)
 
    # Run the main asynchronous function
