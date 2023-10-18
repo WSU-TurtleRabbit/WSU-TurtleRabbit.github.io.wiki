@@ -111,7 +111,6 @@ Execute these commands in the terminal:
    Use `set_position(position=math.nan, velocity=x)` in a loop to send a continuous velocity command:
    ```python
    # Python Script to Control Moteus Motor with a Constant Velocity
-   # Date: 18-10-2023
 
    import moteus
    import math
