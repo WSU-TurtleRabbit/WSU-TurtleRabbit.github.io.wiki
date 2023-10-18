@@ -125,7 +125,7 @@ Execute these commands in the terminal:
        # Send stop command (always use this to clear motor of faults)
        await c.set_stop()
 
-       # Infinite loop to send commands to the motor (motor must receive a command every 100 milliseconds)
+       # Infinite loop to send commands to the motor (motor must receive a command every 100ms)
        while True: 
 
            # Send a velocity command to the motor
@@ -133,7 +133,7 @@ Execute these commands in the terminal:
            # velocity=1 sets the motor to 1 revolution per second
            await c.set_position(position=math.nan, velocity=1, query=True) 
 
-           # Sleep for 50 milliseconds (should not exceed 100 milliseconds)
+           # Sleep for 50ms (should not exceed 100ms)
            await asyncio.sleep(0.05)
 
    # Run the main asynchronous function
