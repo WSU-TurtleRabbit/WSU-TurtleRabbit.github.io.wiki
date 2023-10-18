@@ -43,7 +43,7 @@ Execute these commands in the terminal:
    pip3 install moteus 
    ``` 
   
-#### Install tview 
+#### Install Tview 
    ```bash
    sudo apt install python3-pyside2* python3-serial python3-can python3-matplotlib python3-qtconsole   
    sudo pip3 install asyncqt importlib_metadata pyelftools  
@@ -93,7 +93,7 @@ Execute these commands in the terminal:
    conf write 
    ``` 
 
-#### Send Position Commands in tview (optional)    
+#### Send Position Commands in Tview (optional)    
    In tview: 
    ```bash 
    d pos <pos> <vel> <max_torque>  
