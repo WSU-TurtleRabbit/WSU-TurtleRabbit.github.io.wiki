@@ -121,7 +121,7 @@ Execute these commands in the terminal:
    async def main():
 
        # Initialise controller with id=1
-       c = moteus.Controller(id=1) # # 
+       c = moteus.Controller(id=1) 
 
        # Send stop command (always use this to clear motor of faults)
        await c.set_stop()
