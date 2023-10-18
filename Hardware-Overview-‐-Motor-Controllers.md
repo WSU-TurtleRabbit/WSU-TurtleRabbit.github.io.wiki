@@ -2,9 +2,9 @@
 
 ### Introduction
 
-This guide will run through the initial setup of a moteus controller and its Python library. It will present syntax for sending commands in both velocity and position modes, printing the state of the controller, reading and writing individual registers (such as temperature and position), and will go over operating the controller via the pi3hat. It will also describe the PID-tuning heuristic provided by the official documentation. 
+This guide will run through the initial setup of a moteus controller and its Python library. It will present syntax for sending commands in both velocity and position modes, demonstrate how to read and print the state of the controller, and explain how to read and write individual registers such as temperature and position registers. Additionally, the guide will cover how to operate the controller using a Pi3Hat and will delve into the PID-tuning heuristic as provided in the official documentation. 
 
-If you are a WSU student, it's likely that the moteus boards will already have the firmware installed, and that the moteus library is installed on the Raspberry Pis. You should have the developer kit: a single motor on a stand. You should also have omnidirectional robots with multiple motors attached. If it is your first time using moteus, you might want to learn how to send commands to the motor with the developer kit before controlling multiple motors at once.
+If you are a WSU student, it's likely that the moteus boards will already have the firmware installed, and the Moteus library should be installed on the Raspberry Pis. You'll typically have access to a developer kit, which includes a single motor mounted on a stand. You may also have omnidirectional robots equipped with multiple motors. If you are new to Moteus, we recommend learning how to send commands to the motor using the developer kit before attempting to control multiple motors simultaneously, e.g. with a Pi3Hat.
 
 To setup the moteus controller initially with the developer kit, clamp it down so that it doesn't leap from your desk when it moves abruptly (like a sudden stop). If using a chassis, make sure the motor can spin freely (place the robot on a box). 
 
