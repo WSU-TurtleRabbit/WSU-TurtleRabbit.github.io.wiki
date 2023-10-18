@@ -110,17 +110,31 @@ Execute these commands in the terminal:
 #### Send Velocity Command (single motor)  
    Use `set_position(position=math.nan, velocity=x)` in a loop to send a continuous velocity command:
    ```python
+   # Python Script to Control Moteus Motor with a Constant Velocity
+   # Date: 18-10-2023
+
    import moteus
    import math
    import asyncio 
 
-   async def main(): # Define asynchronous function
-       c = moteus.Controller(id=1) # Initialise controller with id=1
-       await c.set_stop() # Send stop command (always use this to clear motor of faults)
-       while True: # Motor must receive command every 100 milliseconds
+   # Define main asynchronous function
+   async def main():
+
+       # Initialise controller with id=1
+       c = moteus.Controller(id=1) # # 
+
+       # Send stop command (always use this to clear motor of faults)
+       await c.set_stop()
+
+       # Infinite loop to send commands to the motor (motor must receive a command every 100 milliseconds
+       while True: 
+
+       # Send a velocity command to the motor
+       # position=math.nan implies that we are not controlling position
+       # velocity=1 sets the motor to 1 revolution per second
            await c.set_position(position=math.nan, velocity=1, query=True) 
-           await asyncio.sleep(0.05) # Pauses shouldn't exceed 100 milliseconds
+           await asyncio.sleep(0.05) # Sleep for 50 milliseconds (should not exceed 100 milliseconds)
+
+   # Run the main asynchronous function
    asyncio.run(main())
    ```
-
-
