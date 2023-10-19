@@ -6,7 +6,7 @@ This guide will run through the initial setup of a moteus controller and its Pyt
 
 If you are a WSU student, it's likely that the moteus boards will already have the firmware installed, and the moteus library should be installed on the Raspberry Pis. You'll typically have access to a developer kit, which includes a single motor mounted on a stand. You may also have omnidirectional robots equipped with multiple motors. If you are new to moteus, we recommend learning how to send commands to the motor using the developer kit before attempting to control multiple motors simultaneously, e.g. with a Pi3Hat.
 
-To set up the moteus controller initially with the developer kit, clamp it down so that it doesn't leap from your desk when it moves abruptly (like a sudden stop). If using a chassis, make sure the motor can spin freely (place the robot on a box). 
+To set up the moteus controller with the developer kit, clamp it down so that it doesn't leap from your desk when it moves abruptly (like a sudden stop). If using a chassis, make sure the motor can spin freely (place the robot on a box). 
 
 For the developer kit, we recommend using the fdcanusb data cable (JST PH-3 connector) and power cable (mains outlet cable with XT30 connector) to send commands to moteus. 
 
