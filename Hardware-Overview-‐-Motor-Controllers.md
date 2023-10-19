@@ -122,7 +122,7 @@ Execute these commands in the terminal:
        # Initialise controller with id=1
        c = moteus.Controller(id=1) 
 
-       # Send stop command (always use this to clear motor of faults)
+       # Send stop command (always use this to clear the motor of faults)
        await c.set_stop()
 
        # Infinite loop to send commands to the motor (motor must receive a command every 100ms)
