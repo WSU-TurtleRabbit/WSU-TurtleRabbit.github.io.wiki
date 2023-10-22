@@ -131,11 +131,20 @@ Execute these commands in the terminal:
            # Send a velocity command to the motor
            # position=math.nan implies that we are not controlling position
            # velocity=1 sets the motor to 1 revolution per second
-           await c.set_position(position=math.nan, velocity=1, query=True) 
+           state = await c.set_position(position=math.nan, velocity=1, query=True) 
+           
+           # Print the entire state of the controller
+           print(state)
 
-           # Sleep for 50ms (should not exceed 100ms)
-           await asyncio.sleep(0.05)
+           # Print only the position register
+           print("Position:", state.values[moteus.Register.POSITION])
+
+           # Sleep for 20ms (should not exceed 100ms)
+           await asyncio.sleep(0.02)
 
    # Run the main asynchronous function
    asyncio.run(main())
    ```
+
+   The above example will rotate the motor at a constant velocity, print the state of the controller (a range of values including current 
+   position, temperature and velocity), and also print the individual position register. 
