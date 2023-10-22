@@ -148,3 +148,5 @@ Execute these commands in the terminal:
 
    The above example will rotate the motor at a constant velocity, print the state of the controller (a range of values including current 
    position, temperature and velocity), and also print the individual position register. 
+
+ 
