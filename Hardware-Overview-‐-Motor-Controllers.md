@@ -68,7 +68,7 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
   ```
 #### 6. use `ctrl +s` and `ctrl + x` to exit back to the terminal.
 
-#### 7. now you can close the current terminal and open a new one.
+#### 7. now you can close the current terminal and open a new one. or type in `exec $SHELL`
 
 #### 8. now copy and past to insert the following on to the raspberry pi
   ```bash
@@ -78,8 +78,16 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
 #### 9. setting up pyenv
   ```bash
   pyenv update
+  ```
+  try running the following, if successful, you should be able to see a large list.
+  ```bash
+  pyenv install --list
+  ```
+  Since we are trying to get the python down to 3.7, installing version 3.7.12 will do just fine ! 
+  ```bash
   pyenv install 3.7.12
   ```
+
 
 #### 10. now there's a few options : 
   | LOCAL | SHELL | GLOBAL |
@@ -93,6 +101,7 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
   pyenv local 3.7.12
   pyenv global 3.7.12
   ```
+### Uninstalling PythonENV 
 #### 11. if you ever need a reset, you can use one of the following 
   ```bash
   pyenv local --unset
@@ -104,6 +113,7 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
   rm -fr ~/.pyenv
   ```
   also the 3 lines added to the nano editor in the above.
+
 ###**ALL INFORMATION WAS OBTAINED FROM [[https://www.samwestby.com/tutorials/rpi-pyenv.html]]
 
 
