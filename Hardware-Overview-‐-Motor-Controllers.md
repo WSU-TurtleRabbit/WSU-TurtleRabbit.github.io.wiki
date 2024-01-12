@@ -101,7 +101,7 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
   pyenv local 3.7.12
   pyenv global 3.7.12
   ```
-### Uninstalling PythonENV 
+### The following is for Uninstalling PYENV, skip to 13. Unless you know what you're doing
 #### 11. if you ever need a reset, you can use one of the following 
   ```bash
   pyenv local --unset
@@ -114,7 +114,7 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
   ```
   also the 3 lines added to the nano editor in the above.
 
-###**ALL INFORMATION WAS OBTAINED FROM [[https://www.samwestby.com/tutorials/rpi-pyenv.html]]
+### ALL INFORMATION WAS OBTAINED FROM [[https://www.samwestby.com/tutorials/rpi-pyenv.html]]
 
 
 ### Now since we all have a 3.7 something version of python, we can complete the following easily
