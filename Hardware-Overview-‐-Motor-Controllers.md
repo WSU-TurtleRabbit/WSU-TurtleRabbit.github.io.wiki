@@ -122,6 +122,9 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
 #### 13. Install Moteus Library 
    ```bash
    sudo pip3 install moteus
+   ```
+##### You may get into an error for installing the following, please do `pip install --upgrade pip` and try again.
+*This should not be impacting the python version, it's only pip*
    ``` bash   
    pip3 install moteus-pi3hat 
    ``` 
