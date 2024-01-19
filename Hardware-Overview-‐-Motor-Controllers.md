@@ -122,7 +122,8 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
 #### 13. Install Moteus Library 
    ```bash
    sudo pip3 install moteus
-   sudo pip3 install moteus moteus-pi3hat 
+   ``` bash   
+   pip3 install moteus-pi3hat 
    ``` 
   
 #### 14. Install Tview 
