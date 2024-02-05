@@ -67,3 +67,8 @@ Example output from the SSL vision client for one frame:
 
 `"robots_yellow"`: Provides information about the detected robots playing in the yellow team.
 
+# Coordinate system transformation
+The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#coordinate-system). All distances are given in milimeters. 
+
+It is possible to transform the position of for example the ball from the field coordinate system to the local coordinate system of any of the robots. The following section will describe how this can be done. 
+
