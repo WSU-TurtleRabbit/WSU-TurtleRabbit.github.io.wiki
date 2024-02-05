@@ -1,0 +1,69 @@
+# SSL vision overview
+SSL vision is the shared vision system that is used for RoboCup Small Size League. Check out the [original paper](https://www.cs.cmu.edu/~mmv/papers/09robocup-sslvision.pdf) for more information on SSL vision. The Github Repo including a wiki for SSL vision can be found [here](https://github.com/RoboCup-SSL/ssl-vision).
+
+# Coordinate system
+<img width="575" alt="Field_coord" src="https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/cb336444-b353-4687-9d7f-7dd452911426">
+
+_TODO: Add control point positions to the figure._
+
+
+# Field configuration
+Set the field configurations. They are necessary for the camera calibration. Field configuration can be found in the SSL vision data tree on the left hand side under Global/Field Configuration. Note: all measurements are in milimeters. 
+* Field length: 5040mm
+* Field width: 2760mm
+* Line thickness: 50mm
+* Number of Line Segments: 5
+* Number of Arcs: 0
+
+# Camera calibration
+### 0. Check visualization options
+In the visualisation options (_TODO: Add location of visualization options_) check the "camera calibration" and "camera calibration result" options.
+![Camera_calibration](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/674b04bb-6ff2-4994-be9a-783d8e6e9ff2)
+### 1. Reset
+Select the camera calibration tab on the right hand side and click the "Reset" button. 
+### 2. Update control points
+It is important that the number of line segments and the number of arcs are correct before updating the calibration points. Click the "Update calibration points" button. The four calibration points change their displayed coordinates accordingly. Move the calibration points so they are placed according to their displayed coordinates. To move the calibration points simply drag and drop them in the camera image. For our setup with five line segments and no arc the four control points are the four corners of the field. The control point with the coordinate (-half of the field length, - half of the field width) goes in the left upper corner of the field. 
+### 3. Initial calibration
+Once the calibration points are placed click the "Do initial calibration" button. The red field lines should align with the field. 
+### 4. Improve initial calibration
+Next drag the camera height (in our case this is 2690mm) and the distortion slider until the calibration results approximated the actual field lines. Click on "Do initial calibration" to update the calibration. Repeat until the calibration looks good. 
+### 5. Additional calibration points
+In addition to the four corner points SSL vision also uses points on the field lines for calibration. It detect the field lines automatically using basic edge detection. In the list of visualisation options check the "Detected edges" and "Line search corridor" options (_TODO: Check how those options are actually called._). Now use the "Line search corridor width" slider so the the field lines are within the shown search corridor. Then click on "Detect additional points". 
+### 6. Full calibration
+There should now be a bunch of points marked along the field lines. Now click on the "Do full calibration" button. 
+### 7. Refine
+If necessary the last two steps can be repeated with a smaller corridor the improve the calibration results. 
+
+_TODO: Add screenshots_
+
+# Colour segmentation
+The robot and ball detection is done by the SSL vision software. It does so be colour thresholding. For that we need to populate a LUT (look up table). 
+_TODO: Add screenshots, descriptions about where to find what._
+
+Select a colour from the list on the right hand side (for example green) and click on sample points in the camera view where this colour can be seen. The field green does not need to be selected, also cyan is not used. 
+You can turn on the "Thresholding" option from the visualisation options list to show the thresholded image. That can help to refine the LUT. When the thresholding is not good yet select more sample points. 
+
+_TODO: Add something about min blob area and max marker size._
+
+# Image capture settings
+### Zed 2 camera
+_TODO: Add more detail and information about where those settings can be found._
+Camera settings can only be changes when the image is not currently captured! So either click "stop" or open the SSL vision GUI with "./bin/vision" without the "-s".
+* Resolution:
+* Frame rate:
+
+### other camera
+* Resolution:
+* Frame rate:
+
+# SSL vision output format
+Example output from the SSL vision client for one frame:
+`{"frame_number":707,"t_capture":10.783568999999993,"t_sent":10.783568999999993,"camera_id":3,"balls":[{"confidence":0.95492375,"x":0,"y":0,"pixel_x":0,"pixel_y":0}],"robots_blue":[{"confidence":1,"robot_id":0,"x":-1499.9639,"y":1120,"orientation":0,"pixel_x":-1499.9639,"pixel_y":1120},{"confidence":1,"robot_id":1,"x":-1499.9639,"y":1.9834129e-11,"orientation":-0,"pixel_x":-1499.9639,"pixel_y":1.9834129e-11},{"confidence":1,"robot_id":3,"x":-549.9639,"y":4.5318516e-11,"orientation":-0,"pixel_x":-549.9639,"pixel_y":4.5318516e-11},{"confidence":1,"robot_id":4,"x":-2499.9639,"y":8.739209e-11,"orientation":-0,"pixel_x":-2499.9639,"pixel_y":8.739209e-11},{"confidence":1,"robot_id":5,"x":-3599.9639,"y":4.5971272e-11,"orientation":-0,"pixel_x":-3599.9639,"pixel_y":4.5971272e-11}]}
+{"frame_number":708,"t_capture":10.800235999999993,"t_sent":10.800235999999993,"camera_id":0,"balls":[{"confidence":0.952645,"x":0,"y":0,"pixel_x":0,"pixel_y":0}],"robots_yellow":[{"confidence":1,"robot_id":0,"x":1497.5712,"y":1120,"orientation":3.1415927,"pixel_x":1497.5712,"pixel_y":1120},{"confidence":1,"robot_id":1,"x":1497.5712,"y":-1.2529437e-12,"orientation":3.1415927,"pixel_x":1497.5712,"pixel_y":-1.2529437e-12},{"confidence":1,"robot_id":3,"x":547.5712,"y":9.41912e-12,"orientation":-3.1415927,"pixel_x":547.5712,"pixel_y":9.41912e-12},{"confidence":1,"robot_id":4,"x":2497.5713,"y":6.193469e-12,"orientation":-3.1415927,"pixel_x":2497.5713,"pixel_y":6.193469e-12},{"confidence":1,"robot_id":5,"x":359`
+
+`"balls"`: Provides information about the detected balls. For each detected ball the confidence, the x and y coordinates in the field coordinate system and the pixel position are given.
+
+`"robots_blue"`: Provides information about the detected robots playing in the blue team. For each detected robot the confidence, the robot id (based on pattern), the x and y coordinates in the field coordinate system, the orientation and the pixel position are given. 
+
+`"robots_yellow"`: Provides information about the detected robots playing in the yellow team.
+
