@@ -2,10 +2,7 @@
 SSL vision is the shared vision system that is used for RoboCup Small Size League. Check out the [original paper](https://www.cs.cmu.edu/~mmv/papers/09robocup-sslvision.pdf) for more information on SSL vision. The Github Repo including a wiki for SSL vision can be found [here](https://github.com/RoboCup-SSL/ssl-vision).
 
 # Coordinate system
-<img width="575" alt="Field_coord" src="https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/cb336444-b353-4687-9d7f-7dd452911426">
-
-_TODO: Add control point positions to the figure._
-
+<img width="1023" alt="Field_coord" src="https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/6c1a8433-4744-411c-9017-b110c7cb9128">
 
 # Field configuration
 Set the field configurations. They are necessary for the camera calibration. Field configuration can be found in the SSL vision data tree on the left hand side under Global/Field Configuration. Note: all measurements are in milimeters. 
@@ -17,7 +14,7 @@ Set the field configurations. They are necessary for the camera calibration. Fie
 
 # Camera calibration
 ### 0. Check visualization options
-In the visualisation options (_TODO: Add location of visualization options_) check the "camera calibration" and "camera calibration result" options.
+In the visualisation options ("Thread 0/ Image Capture/ Visualization") check the "camera calibration" and "camera calibration result" options.
 ![Camera_calibration](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/674b04bb-6ff2-4994-be9a-783d8e6e9ff2)
 ### 1. Reset
 Select the camera calibration tab on the right hand side and click the "Reset" button. 
@@ -27,8 +24,9 @@ It is important that the number of line segments and the number of arcs are corr
 Once the calibration points are placed click the "Do initial calibration" button. The red field lines should align with the field. 
 ### 4. Improve initial calibration
 Next drag the camera height (in our case this is 2690mm) and the distortion slider until the calibration results approximated the actual field lines. Click on "Do initial calibration" to update the calibration. Repeat until the calibration looks good. 
+If the distortion slider distorts the image in the wrong way change the principal point of the camera ("Thread 0/Camera Calibrator/Camera Parameters") the principal point x and principal point y should be the pixel coordinates of the camera. So probably in the middle of field.
 ### 5. Additional calibration points
-In addition to the four corner points SSL vision also uses points on the field lines for calibration. It detect the field lines automatically using basic edge detection. In the list of visualisation options check the "Detected edges" and "Line search corridor" options (_TODO: Check how those options are actually called._). Now use the "Line search corridor width" slider so the the field lines are within the shown search corridor. Then click on "Detect additional points". 
+In addition to the four corner points SSL vision also uses points on the field lines for calibration. It detect the field lines automatically using basic edge detection. In the list of visualisation options check the "Detected edges" option. Now use the "Line search corridor width" slider so the the field lines are within the shown search corridor. Then click on "Detect additional points". 
 ### 6. Full calibration
 There should now be a bunch of points marked along the field lines. Now click on the "Do full calibration" button. 
 ### 7. Refine
@@ -44,17 +42,24 @@ Select a colour from the list on the right hand side (for example green) and cli
 You can turn on the "Thresholding" option from the visualisation options list to show the thresholded image. That can help to refine the LUT. When the thresholding is not good yet select more sample points. 
 
 _TODO: Add something about min blob area and max marker size._
+Ball-in-Field Extra space 3mm
+
 
 # Image capture settings
 ### Zed 2 camera
-_TODO: Add more detail and information about where those settings can be found._
-Camera settings can only be changes when the image is not currently captured! So either click "stop" or open the SSL vision GUI with "./bin/vision" without the "-s".
-* Resolution:
-* Frame rate:
+Camera settings can only be changes when the image is not currently capturing! So either click "stop" or open the SSL vision GUI with "./bin/vision" without the "-s". The camera settings can be found at "Thread 0/Image Capture/ Video 4 Linux/ Capture Settings".
+* Resolution: 
+  * width: 2560
+  * height: 720
+* Frame rate: 60
+* Pixel format: YUYV
 
 ### other camera
 * Resolution:
-* Frame rate:
+  * width:
+  * heigth:
+* Frame rate: 60
+* Pixel format: MJPEG
 
 # SSL vision output format
 Example output from the SSL vision client for one frame:
@@ -69,7 +74,7 @@ Example output from the SSL vision client for one frame:
 
 # Troubeshooting
 ### The camera is not shown in the thread
-Type ```v4l2-ctl --list-devices`` in the terminal. Is the camera listed at all? If not, try unplugging and reconnecting the USB cable, try unplugging and reconnecting the USB cable's power source, try restarting the PC. 
+Type ```v4l2-ctl --list-devices`` in the terminal. Is the camera listed at all? If not, try unplugging and reconnecting the USB cable of the camera (at PC), try unplugging and reconnecting the USB cable's power source, try restarting the PC, try unplugging and reconnecting the USB cable of the camera (at ceiling). 
 
 ### The ball is not stable
 It seem to detects balls everywhere. Try to increase the min_blob_area so not every tiny speckle of orange gets detected as a ball.
@@ -80,7 +85,6 @@ It seem to detects balls everywhere. Try to increase the min_blob_area so not ev
 
 ### Thesholding looks good but no robots are detected
 Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. 
-
 
 # Coordinate system transformation
 The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#coordinate-system). All distances are given in milimeters. 
