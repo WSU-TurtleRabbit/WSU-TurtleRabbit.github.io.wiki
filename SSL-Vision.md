@@ -67,6 +67,21 @@ Example output from the SSL vision client for one frame:
 
 `"robots_yellow"`: Provides information about the detected robots playing in the yellow team.
 
+# Troubeshooting
+### The camera is not shown in the thread
+Type ```v4l2-ctl --list-devices`` in the terminal. Is the camera listed at all? If not, try unplugging and reconnecting the USB cable, try unplugging and reconnecting the USB cable's power source, try restarting the PC. 
+
+## The ball is not stable
+It seem to detects balls everywhere. Try to increase the min_blob_area so not every tiny speckle of orange gets detected as a ball.
+
+## Frame rate and/or resolution are not supported -> program crashes
+- Stop the image capture and change settings
+- If the program has crashed because of it and crashes every time you try to restart it try to open it not with ```./bin/vision -s``` but with ```./bin/vision```. Not it is not capturing and you can change the resolution and frame rate
+
+## Thesholding looks good but no robots are detected
+Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. 
+
+
 # Coordinate system transformation
 The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#coordinate-system). All distances are given in milimeters. 
 
