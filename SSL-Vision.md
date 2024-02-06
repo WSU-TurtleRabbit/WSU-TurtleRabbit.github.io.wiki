@@ -72,3 +72,65 @@ The SSL vision client outputs the position and orientation of the detected robot
 
 It is possible to transform the position of for example the ball from the field coordinate system to the local coordinate system of any of the robots. The following section will describe how this can be done. 
 
+![coord_system_transformation](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/9f146812-3aa2-4785-ab0c-1c8bc72c0696)
+
+Transformation of the coordinate systems can be done using a transformation matrix. A transformation matrix combines rotation (rotate the coordinate systems around its origin) and translation (shifting the coordinates systems origin). It looks like this:
+```
+def transformation_matrix(p):
+    '''
+        input:
+            p: robot pose (x, y, theta)
+        output:
+            transformation matrix (rotation and translation)
+    '''
+
+    p[2] = p[2] - pi/2
+
+    c = np.cos(p[2])
+    s = np.sin(p[2])
+
+    transformation_matrix = np.array([
+        [c, -s, p[0]],
+        [s,  c, p[1]],
+        [0,  0,    1]
+    ])
+
+    return transformation_matrix
+```
+
+The transformation matrix can be applied like that:
+```
+def world2robot(w, p):
+    '''
+        input:
+            w: position in the world coordinate system (x,y)
+            p: robot pose (x, y, theta)
+        output:
+            r: position in the robot coordinate system (x,y)
+    '''
+    trans_matrix = inv(transformation_matrix(p))
+    w = np.append(w, 1) # (x,y,1)
+
+    r = np.dot(trans_matrix, w)[:2]
+
+    return r
+
+def robot2world(r, p):
+    '''
+        input:
+            r: position in the robot coordinate system (x,y)
+            p: robot pose (x, y, theta)
+        output:
+            w: position in the robot coordinate system (x,y)
+    '''
+    trans_matrix = transformation_matrix(p)
+    r = np.append(r, 1) # (x,y,1)
+
+    w = np.dot(trans_matrix, r)[:2]
+
+    return w
+```
+
+Note: A rotation matrix assumed that the angle is measures between the two y axes of the differnt coordinate systems. Because of how the robot coordinate system is defined in out case SSL vision outputs the angle between the x axis of the field/world coordinate system and the y axis of the robot coordinate system. To account for that we do ```p[2] = p[2] - pi/2```.
+
+Further reading: If you want to see how a transformation matrix works check out this [website](https://articulatedrobotics.xyz/5-transformation_matrices/). Scroll down to the Geogebra section and play around with the parameters. 
