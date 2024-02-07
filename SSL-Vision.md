@@ -26,6 +26,7 @@ Set the field configurations. They are necessary for the camera calibration. Fie
 # Camera Calibration
 ### 0. Check visualization options
 In the visualisation options ("Thread 0/ Image Capture/ Visualization") check the "camera calibration" and "camera calibration result" options.
+
 ![Camera_calibration](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/674b04bb-6ff2-4994-be9a-783d8e6e9ff2)
 ### 1. Reset
 Select the camera calibration tab on the right hand side and click the "Reset" button. 
