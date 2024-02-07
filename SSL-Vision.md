@@ -94,7 +94,7 @@ It seem to detects balls everywhere. Try to increase the min_blob_area so not ev
 - If the program has crashed because of it and crashes every time you try to restart it try to open it not with ```./bin/vision -s``` but with ```./bin/vision```. Not it is not capturing and you can change the resolution and frame rate
 
 ### Thesholding looks good but no robots are detected
-Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. You can find the setting for the max marker area at "Global/Robot Detection/ Pattern/ Center Marker Setting". For Zed2 a xax width and height of 500 pixels and a max area of 1000 pixels seems to work. 
+Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. You can find the setting for the max marker area at "Global/Robot Detection/ Pattern/ Center Marker Setting". For Zed2 a max width and height of 500 pixels and a max area of 1000 pixels seems to work. 
 
 # Coordinate System Transformation
 The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/#coordinate-system). All distances are given in milimeters. 
