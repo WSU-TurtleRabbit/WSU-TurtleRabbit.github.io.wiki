@@ -96,6 +96,12 @@ It seem to detects balls everywhere. Try to increase the min_blob_area so not ev
 ### Thesholding looks good but no robots are detected
 Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. You can find the setting for the max marker area at "Global/Robot Detection/ Pattern/ Center Marker Setting". For Zed2 a max width and height of 500 pixels and a max area of 1000 pixels seems to work. 
 
+### The client field GUI field does not match the real positions
+A way to fix this is to check the distortion of the field calibration, if the distortion is off it will usually lead to the SSL vision client field perception of the relative positions of the clients being warped, furthermore incorrect distortion can also change the id of the robot at certain angles. 
+
+### Robots or balls unstable when near the edges of the field 
+This phenomenon usually occurs when the wild robot or ball is near the white lines, as sometimes the colors from the markers get confused as part of the white line, this will make certain colors unstable when near the line, resulting in the robot ID flickering or generally being unstable on the GUI. YOU can fix this by using <clear> or YUV calibration to get rid of the colors on the while line will make your robot detection more stable through the edges. 
+
 # Coordinate System Transformation
 The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/#coordinate-system). All distances are given in milimeters. 
 
