@@ -9,7 +9,7 @@ First change to the ssl-vision directory with ```cd ssl-vision``` starting from 
 **Graphical client**: This shows you the detected robots and balls in a graphical interface. Type ```./bin/graphicalClient```.
 ![VisualClientGUI](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/a5f0de2d-8cb7-4751-b791-0d6df71a421b)
 
-**Terminal client**: This return the json output for every frame which includes information about the current frame, detected balls, detected robots, etc. Type ```./bin/client```. The output looks like [this](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#ssl-vision-output-json) for every single frame which it receives.
+**Terminal client**: This return the json output for every frame which includes information about the current frame, detected balls, detected robots, etc. Type ```./bin/client```. The output looks like [this](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision#ssl-vision-output-json) for every single frame which it receives.
 
 # Coordinate System
 In this image you can see how the coordinate system is defined. All coordinates are given in milimeters. The control point positions are needed for the camera calibration. See in the camera calibration section below. 
@@ -97,7 +97,7 @@ It seem to detects balls everywhere. Try to increase the min_blob_area so not ev
 Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. You can find the setting for the max marker area at "Global/Robot Detection/ Pattern/ Center Marker Setting". For Zed2 a xax width and height of 500 pixels and a max area of 1000 pixels seems to work. 
 
 # Coordinate System Transformation
-The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#coordinate-system). All distances are given in milimeters. 
+The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/#coordinate-system). All distances are given in milimeters. 
 
 It is possible to transform the position of for example the ball from the field coordinate system to the local coordinate system of any of the robots. The following section will describe how this can be done. 
 
