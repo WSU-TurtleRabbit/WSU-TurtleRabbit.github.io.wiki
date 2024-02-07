@@ -9,7 +9,7 @@ First hange to the ssl-vision directory with ```cd ssl-vision``` starting from t
 **Graphical client**: This shows you the detected robots and balls in a graphical interface. Type ```./bin/graphicalClient```.
 ![VisualClientGUI](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/a5f0de2d-8cb7-4751-b791-0d6df71a421b)
 
-**Terminal client**: This return the json output for every frame which includes information about the current frame, detected balls, detected robots, etc. Type ```./bin/client. The output looks like [this](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#ssl-vision-output-format).
+**Terminal client**: This return the json output for every frame which includes information about the current frame, detected balls, detected robots, etc. Type ```./bin/client```. The output looks like [this](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#ssl-vision-output-format).
 
 # Coordinate system
 <img width="1023" alt="Field_coord" src="https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/6c1a8433-4744-411c-9017-b110c7cb9128">
