@@ -17,5 +17,6 @@ With an aim for simplicity and transparency, our approach to the RoboCup SSL com
 - [Hardware Overview](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Hardware-Overview)
   - [Motor Controllers](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Hardware-Overview-%E2%80%90-Motor-Controllers)
 - [Software Overview](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Software-Overview)
+- [SSL Vision Software](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision)
 
 
