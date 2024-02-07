@@ -1,6 +1,16 @@
 # SSL vision overview
 SSL vision is the shared vision system that is used for RoboCup Small Size League. Check out the [original paper](https://www.cs.cmu.edu/~mmv/papers/09robocup-sslvision.pdf) for more information on SSL vision. The Github Repo including a wiki for SSL vision can be found [here](https://github.com/RoboCup-SSL/ssl-vision).
 
+# Opening the SSL vision software, graphical client and terminal client
+First hange to the ssl-vision directory with ```cd ssl-vision``` starting from the home directory.
+
+**SSL vision software**: This is used for calibration, changing settings, etc. Type ```./bin/vision -s``` to start the software with image capturing, ```./bin/vision``` to start the software without image capturing.
+
+**Graphical client**: This shows you the detected robots and balls in a graphical interface. Type ```./bin/graphicalClient```.
+![VisualClientGUI](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/a5f0de2d-8cb7-4751-b791-0d6df71a421b)
+
+**Terminal client**: This return the json output for every frame which includes information about the current frame, detected balls, detected robots, etc. Type ```./bin/client. The output looks like [this](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#ssl-vision-output-format).
+
 # Coordinate system
 <img width="1023" alt="Field_coord" src="https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/6c1a8433-4744-411c-9017-b110c7cb9128">
 
@@ -32,22 +42,19 @@ There should now be a bunch of points marked along the field lines. Now click on
 ### 7. Refine
 If necessary the last two steps can be repeated with a smaller corridor the improve the calibration results. 
 
-_TODO: Add screenshots_
-
 # Colour segmentation
-The robot and ball detection is done by the SSL vision software. It does so be colour thresholding. For that we need to populate a LUT (look up table). 
-_TODO: Add screenshots, descriptions about where to find what._
+The robot and ball detection is done by the SSL vision software. It does so be colour thresholding. For that we need to populate a LUT (look up table). Go to the "Auto Color Calibration" tab on the right hand side. 
+![AutoColorCalibration](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/bb90a01d-c0eb-4020-9cc9-cb14d7903aa8)
 
-Select a colour from the list on the right hand side (for example green) and click on sample points in the camera view where this colour can be seen. The field green does not need to be selected, also cyan is not used. 
+Select a colour from the list on the right hand side (for example green) and click on sample points in the camera view where this colour can be seen. The field green does not need to be selected, also cyan is not used. You need to click "Update LUT" to update the thresholded image. 
 You can turn on the "Thresholding" option from the visualisation options list to show the thresholded image. That can help to refine the LUT. When the thresholding is not good yet select more sample points. 
 
-_TODO: Add something about min blob area and max marker size._
-Ball-in-Field Extra space 3mm
-
+Furthermore, there is the "blob" option in the visualisation list. This shows you the detected blobs (e.g. a marker, the ball, etc.).
 
 # Image capture settings
-### Zed 2 camera
 Camera settings can only be changes when the image is not currently capturing! So either click "stop" or open the SSL vision GUI with "./bin/vision" without the "-s". The camera settings can be found at "Thread 0/Image Capture/ Video 4 Linux/ Capture Settings".
+
+### Zed 2 camera
 * Resolution: 
   * width: 2560
   * height: 720
@@ -74,7 +81,7 @@ Example output from the SSL vision client for one frame:
 
 # Troubeshooting
 ### The camera is not shown in the thread
-Type ```v4l2-ctl --list-devices`` in the terminal. Is the camera listed at all? If not, try unplugging and reconnecting the USB cable of the camera (at PC), try unplugging and reconnecting the USB cable's power source, try restarting the PC, try unplugging and reconnecting the USB cable of the camera (at ceiling). 
+Type ```v4l2-ctl --list-devices``` in the terminal. Is the camera listed at all? If not, try unplugging and reconnecting the USB cable of the camera (at PC), try unplugging and reconnecting the USB cable's power source, try restarting the PC, try unplugging and reconnecting the USB cable of the camera (at ceiling). 
 
 ### The ball is not stable
 It seem to detects balls everywhere. Try to increase the min_blob_area so not every tiny speckle of orange gets detected as a ball.
@@ -84,7 +91,7 @@ It seem to detects balls everywhere. Try to increase the min_blob_area so not ev
 - If the program has crashed because of it and crashes every time you try to restart it try to open it not with ```./bin/vision -s``` but with ```./bin/vision```. Not it is not capturing and you can change the resolution and frame rate
 
 ### Thesholding looks good but no robots are detected
-Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. 
+Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. You can find the setting for the max marker area at "Global/Robot Detection/ Pattern/ Center Marker Setting". For Zed2 a xax width and height of 500 pixels and a max area of 1000 pixels seems to work. 
 
 # Coordinate system transformation
 The SSL vision client outputs the position and orientation of the detected robots. Furthermore, it outputs the position of the detected balls. The position is given in coordinates in the field coordinate sytem. The origin is in the center of the field as can be see in the image [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision/_edit#coordinate-system). All distances are given in milimeters. 
