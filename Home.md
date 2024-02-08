@@ -1,4 +1,5 @@
 # WSU-TurtleRabbit
+![DSC_2226](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/6dda916c-34f4-47cb-b03e-81e8fac5ab10)
 
 ## Objective
 Our goal is to compete in the RoboCup Small Size League (SSL) with a team of autonomous robots.
