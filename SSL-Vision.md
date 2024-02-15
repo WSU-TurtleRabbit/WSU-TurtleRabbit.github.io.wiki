@@ -1,7 +1,12 @@
 # SSL Vision Overview
 SSL vision is the shared vision system that is used for RoboCup Small Size League. Check out the [original paper](https://www.cs.cmu.edu/~mmv/papers/09robocup-sslvision.pdf) for more information on SSL vision. The Github Repo including a wiki for SSL vision can be found [here](https://github.com/RoboCup-SSL/ssl-vision).
 
-# Opening the SSL Vision Software, Graphical Client and Terminal Client
+Table of contents:
+- [Opening the SSL Vision Software, Graphical Client and Terminal Client](#openssl)
+- [Coordinate System](#cosy)
+- [Field Configuration](#fieldconfig)
+
+# Opening the SSL Vision Software, Graphical Client and Terminal Client  {#openssl}
 First change to the ssl-vision directory with ```cd ssl-vision``` starting from the home directory.
 
 **SSL vision software**: This is used for calibration, changing settings, etc. Type ```./bin/vision -s``` to start the software with image capturing, ```./bin/vision``` to start the software without image capturing.
@@ -11,11 +16,11 @@ First change to the ssl-vision directory with ```cd ssl-vision``` starting from 
 
 **Terminal client**: This return the json output for every frame which includes information about the current frame, detected balls, detected robots, etc. Type ```./bin/client```. The output looks like [this](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/SSL-Vision#ssl-vision-output-json) for every single frame which it receives.
 
-# Coordinate System
+# Coordinate System {#cosy}
 In this image you can see how the coordinate system is defined. All coordinates are given in milimeters. The control point positions are needed for the camera calibration. See in the camera calibration section below. 
 <img width="1023" alt="Field_coord" src="https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/assets/132068664/6c1a8433-4744-411c-9017-b110c7cb9128">
 
-# Field Configuration
+# Field Configuration {#fieldconfig}
 Set the field configurations. They are necessary for the camera calibration. Field configuration can be found in the SSL vision data tree on the left hand side under "Global/Field Configuration". Note: all measurements are in milimeters. 
 * Field length: 5040mm
 * Field width: 2760mm
