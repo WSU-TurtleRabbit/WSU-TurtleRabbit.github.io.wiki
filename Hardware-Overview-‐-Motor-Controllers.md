@@ -52,7 +52,7 @@ There are multiple ways to do it, but for simplicity of ROBOCUP, please use the 
   -> This will allow you to stop receiving and external managed error
 
 Since the newer raspberry pi os will be compatible for the newer moteus libraries. Thus set 3-12 about replacing os with 3.7 was removed.
-
+see [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Installing-additional-python-version-onto-raspberrypi) for how to install another python version onto RaspberryPi.
 
 #### 13. Install Moteus Library 
    ```bash
