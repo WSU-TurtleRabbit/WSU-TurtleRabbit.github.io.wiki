@@ -4,7 +4,7 @@
   ```
 #### 2. get upgrade
   ```bash
-  sudo apt install upgrade
+  sudo apt upgrade
   ```
 
 #### 3. Install the package python environment - [pyenv](https://github.com/pyenv/pyenv)
