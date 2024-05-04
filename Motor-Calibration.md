@@ -172,12 +172,21 @@ if everything is completed without any problem, you are good to go. [^10]
 ---
 
 [^1]: why ? This is because, this allows the moteus controller board to operate with the newest moteus library from mjbots :)
+
 [^2]: To know your path to the file, you will have to navigate the files and click around to see if you found the `.elf` file. By default, it should be within the `Downloads`. folder. If you got lost, please seek help from others.
+
 [^3]: If that did not happen, please make sure that you are able to access your motor via  `tview` or `moteus_tool --console`. Otherwise, check your `fdcan` and `power` connections
+
 [^4]: Well, technically you won't be here if you are not calibrating the motor right?
+
 [^5]: The motor needs space so that it can spin freely and it doesn't injure or damage itself.
+
 [^6]: Or you will get an angry Oliver chasing after you. 
+
 [^7]: PS : I have no idea, probably safety reasons. 
+
 [^8]: Otherwise, take a screenshot and please let Oliver or Darpan or Emma know
+
 [^9]: Otherwise, check your connection to motor again or run `moteus_tool --console` to check for `Target id`
+
 [^10]: Otherwise, please go through the above steps and see where you think you have potentially done wrong. Afterall, only you know the problem since you're the person carrying out the operation :). 
