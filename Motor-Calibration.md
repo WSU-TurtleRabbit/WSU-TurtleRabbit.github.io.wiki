@@ -1,10 +1,3 @@
-CreatedOn: 2024-05-04 - 19:46:12 ,
-LastMod: 2024-05-04 - 23:55:34 ,
-Author: Emma ,
-Last Edited: Emma ,
-
-
-# Motor Calibration
 
 To Calibrate Motor please make sure you are using the Nvidia Jetson or a raspberry pi with a tview and moteus tool available.
 
