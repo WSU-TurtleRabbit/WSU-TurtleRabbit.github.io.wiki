@@ -1,4 +1,6 @@
 # work in progress
+
+This guide will let you set up the matte.
 ### Used products
 - Tarot 4008 Martin BLDC Motor (18N/24 Pole 330 KV) (the motor...)
 - moteus r4.11 controller (motor controller)
@@ -36,9 +38,11 @@ Now the last step is to connect the wires and fix the pi3hat onto the raspberry 
 For the image on the raspberry pi, here the generic Raspberry pi Os (64-bit) with desktop is used, and is flashed onto an sd card.
 The pi can be booted up using SSH and can be connected to your local hotspot. The password for the wifi as well as ssh can be edited in the software while using raspberry pi imager to flash.
 
-The commands below can then be used to setup moteus.
+The commands below can then be used to setup moteus. This can be done through SSH or directly on the pi.
 
 `sudo apt update`  
+
+`sudo apt upgrade`  
 
 `python -m venv --system-site-packages moteus-venv`  
 
@@ -70,10 +74,10 @@ It should output something similar to this, if everything was successful.
 now if the can cable is connected to 1, you can directly control the motor. 
 
 To control the motor the console commands can be used, which is started using
-`moteus_tool -c`
-After which commands like this can be used
-`d pos nan 2 nan`
-This will run the motor, at a speed of 2 revolutions per second. To stop the motor the following command can be used
-`d stop`
+
+`moteus_tool -c`  
+
+After which commands like `d pos nan 2 nan` can be used.
+This will run the motor, at a speed of 2 revolutions per second. To stop the motor `d stop` can be used. further commands can be found [here](https://github.com/mjbots/moteus/blob/main/docs/reference.md)
 
 
