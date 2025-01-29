@@ -6,29 +6,68 @@
 - raspberry pi 4 (main brains of the system)
 
 ### Hardware setup
-The first step is to create the power and can cables. For the power cables, the XT30 connectors must be used. For the current setup, with the use of a lab power supply to power the motor, the XT30 power cables have been connected to a suitable connector for the power supply as shown in the image.
+The first step is to create the power and can cables. For the power cables, the XT30 connectors must be used. For the current setup, with the use of a lab power supply to power the motor, the XT30 power cables have been connected to a suitable connector for the power supply.
 
-(insert image)
+For the can cables. Three different coloured wires must be stripped and crimped using a crimping tool and the provided crimps. make sure to not crimp the part where the wire will later be inserted. This YouTube video from the channel Teaching tech can be helpful https://www.youtube.com/watch?app=desktop&v=GZOh1NzqzzU&list=WL&index=7&t=452s . An example can be seen in the picture below.
 
-For the can cables. Three different coloured wires must be stripped and crimped using a crimping tool and the provided crimps. make sure to not crimp the part where the wire will later be inserted. An example can be seen in the picture below.
-
-(insert image)
+<p align="center" transform: rotate(45deg)>
+  <img src="https://github.com/user-attachments/assets/68341b45-0979-4dca-9718-e579adb3c72e" alt="drawing" width="300" height="400"/>
+</p>
 
 Now the motor must be soldered to the motor controller. This video from mjbot will be helpful for soldering. https://www.youtube.com/watch?v=dbV0jIN8Ay4
 
-For the controller to recognize the position of the motor, it uses a magnetic encoder on the back of the controller. To assist in this, the provided magnet is attached to the motor using a special 3d printed bracket. To hold the motor and controller together, a 3d printed stand is used. The CAD files for all of it are given below.
+For the controller to recognize the position of the motor, it uses a magnetic encoder on the back of the controller. To assist in this, the provided magnet is attached to the motor using a special 3d printed bracket. To hold the motor and controller together, a 3d printed stand is used. The link for the Onshape CAD files for all of it are given below.
 
-(include cad files)
+Magnet holder -
+https://cad.onshape.com/documents/2e153ed681eebdaaf7d8b251/w/812046ec1f7423f1131365f5/e/11d4fae96f4f657fb80e7d1d?renderMode=0&uiState=678a451ea83d3e71e8c5b4d5
+
+Motor and Moteus controller holder (edited from mjbots)-
+https://cad.onshape.com/documents/851867438a32ccbffa986610/w/7df0f64bb0e89a69220c79dc/e/2511706e4b5a8bb98b24bf8b?renderMode=0&uiState=678a4575d14a07639b77bab8
+
 
 Now the last step is to connect the wires and fix the pi3hat onto the raspberry pi 4, like shown in the picture.
 
-(insert image)
+<p align="center">
+      <img src="https://github.com/user-attachments/assets/7a9d60c4-60d1-4015-92c5-cf368e0f746a" alt="drawing" width="600" height="400"/>
+</p>
+
 
 ### software setup
 For the image on the raspberry pi, here the generic Raspberry pi Os (64-bit) with desktop is used, and is flashed onto an sd card.
 The pi can be booted up using SSH and can be connected to your local hotspot. The password for the wifi as well as ssh can be edited in the software while using raspberry pi imager to flash.
 
-(below repeat commands to set up)
+The commands below can then be used to setup moteus.
+
+`sudo apt update`  
+
+`python -m venv --system-site-packages moteus-venv`  
+
+`source moteus-venv/bin/activate`  
+
+`pip install moteus`  
+
+`sudo apt install libraspberrypi-dev`  
+
+
+To install pi3hat.
+ 
+`sudo bash`  
+
+`source moteus-venv/bin/activate`  
+
+`pip install moteus-pi3hat`
+
+ 
+To test if the motor controller is connected to the motor, this command can be used -  
+`moteus_tool -t 1 --info`  
+
+It should output something similar to this, if everything was successful.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/51ef7ff9-1322-4cf1-a42b-90905cf75555" alt="drawing" width="800" height="250"/>
+</p>
+
+now if the can cable is connected to 1, you can directly control the motor. 
 
 To control the motor the console commands can be used, which is started using
 `moteus_tool -c`
@@ -36,8 +75,5 @@ After which commands like this can be used
 `d pos nan 2 nan`
 This will run the motor, at a speed of 2 revolutions per second. To stop the motor the following command can be used
 `d stop`
-
-
-
 
 
