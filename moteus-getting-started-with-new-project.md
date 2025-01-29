@@ -1,6 +1,7 @@
 # work in progress
 
-This guide will let you set up the matte.
+This guide will explain the basics on setting up a raspberry pi 4 with a moteus controller and the mjbots pi3hat.
+
 ### Used products
 - Tarot 4008 Martin BLDC Motor (18N/24 Pole 330 KV) (the motor...)
 - moteus r4.11 controller (motor controller)
