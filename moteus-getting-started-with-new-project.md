@@ -7,11 +7,14 @@ This guide will explain the basics on setting up a raspberry pi 4 with a moteus 
 - moteus r4.11 controller (motor controller)
 - mjbots pi3hat r4.5 (used to control multiple motor controllers)
 - raspberry pi 4 (main brains of the system)
+- Lab power supply
 
 ### Hardware setup
-The first step is to create the power and can cables. For the power cables, the XT30 connectors must be used. For the current setup, with the use of a lab power supply to power the motor, the XT30 power cables have been connected to a suitable connector for the power supply.
+The first step is to create the power and CAN cables. 
 
-For the can cables. Three different coloured wires must be stripped and crimped using a crimping tool and the provided crimps. make sure to not crimp the part where the wire will later be inserted. This YouTube video from the channel Teaching tech can be helpful https://www.youtube.com/watch?app=desktop&v=GZOh1NzqzzU&list=WL&index=7&t=452s . An example can be seen in the picture below.
+For the power cables, two female XT30 connectors must be used. For the current setup, with the use of a lab power supply to power the motor, the XT30 power cables have been connected to a 2.5 mm pin plug, suitable for the lab power supply. Make sure of the polarity, the connectors have the polarity written on them.
+
+For the CAN cables. Three different coloured wires must be stripped and crimped using a crimping tool and the provided crimps. make sure to not crimp the part where the wire will later be inserted. Also make sure to use a crimping tool that is suitable. It should be specified for a JST ph3 2mm crimps. This YouTube video from the channel Teaching tech can be helpful https://www.youtube.com/watch?app=desktop&v=GZOh1NzqzzU&list=WL&index=7&t=452s . An example can be seen in the picture below.
 
 <p align="center" transform: rotate(45deg)>
   <img src="https://github.com/user-attachments/assets/68341b45-0979-4dca-9718-e579adb3c72e" alt="drawing" width="300" height="400"/>
@@ -19,7 +22,7 @@ For the can cables. Three different coloured wires must be stripped and crimped 
 
 Now the motor must be soldered to the motor controller. This video from mjbot will be helpful for soldering. https://www.youtube.com/watch?v=dbV0jIN8Ay4
 
-For the controller to recognize the position of the motor, it uses a magnetic encoder on the back of the controller. To assist in this, the provided magnet is attached to the motor using a special 3d printed bracket. To hold the motor and controller together, a 3d printed stand is used. The link for the Onshape CAD files for all of it are given below.
+For the controller to recognize the position of the motor, it uses a magnetic encoder on the back of the controller. To assist in this, the provided magnet is attached to the motor using a special 3d printed bracket. To connect the magnet holder to the motor a 3 x 5 mm screw must be used with a flushed head. To hold the motor and controller together, a 3d printed stand is used. The link for the Onshape CAD files for all of it are given below.
 
 Magnet holder -
 https://cad.onshape.com/documents/2e153ed681eebdaaf7d8b251/w/812046ec1f7423f1131365f5/e/11d4fae96f4f657fb80e7d1d?renderMode=0&uiState=678a451ea83d3e71e8c5b4d5
@@ -37,7 +40,7 @@ Now the last step is to connect the wires and fix the pi3hat onto the raspberry 
 
 ### software setup
 For the image on the raspberry pi, here the generic Raspberry pi Os (64-bit) with desktop is used, and is flashed onto an sd card.
-The pi can be booted up using SSH and can be connected to your local hotspot. The password for the wifi as well as ssh can be edited in the software while using raspberry pi imager to flash.
+The pi can be booted up using SSH and can be connected to your local hotspot. The password for the wifi as well as ssh can be edited in the imager itself, like the [raspberry pi imager](https://www.raspberrypi.com/software/).
 
 The commands below can then be used to setup moteus. This can be done through SSH or directly on the pi.
 
