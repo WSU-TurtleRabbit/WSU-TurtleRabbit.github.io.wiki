@@ -121,8 +121,9 @@ Please change the following by copy and pasting each line separately
 ```shell
 conf set servopos.position_min nan
 conf set servopos.position_max nan
-conf set servo.default_velocity_limit 15
+conf set servo.default_velocity_limit 10
 conf set servo.default_accel_limit 5
+conf set servo.max_current_A 10
 conf write
 ```
 
