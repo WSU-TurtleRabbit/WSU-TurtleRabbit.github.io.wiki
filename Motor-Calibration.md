@@ -123,7 +123,7 @@ conf set servopos.position_min nan
 conf set servopos.position_max nan
 conf set servo.default_velocity_limit 10
 conf set servo.default_accel_limit 5
-conf set servo.max_current_A 10
+conf set servo.max_current_A 15
 conf write
 ```
 
