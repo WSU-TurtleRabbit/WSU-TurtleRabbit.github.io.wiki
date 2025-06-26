@@ -95,8 +95,41 @@ Then before updating and upgrade the os clone the robot client repo from here ht
 ``git clone -b dev-2025 https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025``
 
 Then give permission to run the file and run the command with sudo privileges 
+
 ``chmod a+x rp4.sh``
+
 ``sudo ./rp4.sh``
 
-This will update and upgrade the file as well as set up everything. it will also run sudo su, if it did not make sure to run ``sudo su`` as well as activate the environment using ``sudo su``
+This will update and upgrade the file as well as set up everything. it will also run sudo su, if it did not make sure to run 
+
+``sudo su`` 
+
+as well as activate the environment using 
+
+``activate_venv``
+
+The moteus commands from before should also be available now.
+
+The next step is to change the id's of all of the motors individually. The best way to do this is to connect on of the controller to the pi3hat on JC1 and run the following commands. (https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Motor-Calibration#step-31-change-id-of-the-moteus-motor)
+First enter the console and change the id of the motor controller from its default 1 to 2.
+`moteus_tool -c`
+`conf set id.id 2`
+You will not get an OK here, press ctrl + C and then enter.
+
+Enter the console again to write the changes 
+`moteus_tool -c`
+`conf write`
+then press ctrl + c and then enter.
+
+Once the Id has been set, move the cable to the second position (JC2), Do this for every controller by first placing it on JC1 and changing the Id.
+
+Once this has been setup, the calibrate bash script can be run, to calibrate all of the motors. (I had to remove the sudo prefix from the command in the file)
+This will rotate the motor and calibrate and can take up to 5 minutes.
+
+Once it is calibrated, the Test.py can be run to see all of the motors turn and output its data.
+
+To run the run.py I had to modify the code, adding __init__.py to the dummy folder as well as adding this to the beginning of the run.py file. you can do this if you face any error with module not being found
+`import sys
+import os
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), 'src')))`
 
