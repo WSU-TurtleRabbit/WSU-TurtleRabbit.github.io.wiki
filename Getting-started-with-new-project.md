@@ -81,7 +81,22 @@ To control the motor the console commands can be used, which is started using
 
 `moteus_tool -c`  
 
-After which commands like `d pos nan 2 nan` can be used.
-This will run the motor, at a speed of 2 revolutions per second. To stop the motor `d stop` can be used. further commands can be found [here](https://github.com/mjbots/moteus/blob/main/docs/reference.md)
+After which the motor can be controlled with the command ``d pos (position) (velocity) (torque)`` example `d pos nan 2 nan` , setting nan will chose values use accordingly.
+This will run the motor, at a velocity of 2 revolutions per second. To stop the motor `d stop` can be used. further commands can be found [here](https://github.com/mjbots/moteus/blob/main/docs/reference.md)
 
+# Set up of Robot
+
+After connecting 4 motors to its controller, they can be attached to the motor controller mount. This is then attached to the base plate.....(continue later)
+
+## Software things
+
+make a fresh flash of rpi os on an sd card and insert in to your rpi4.
+Then before updating and upgrade the os clone the robot client repo from here https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025 to clone the specific dev-2025 branch use this command 
+``git clone -b dev-2025 https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025``
+
+Then give permission to run the file and run the command with sudo privileges 
+``chmod a+x rp4.sh``
+``sudo ./rp4.sh``
+
+This will update and upgrade the file as well as set up everything. it will also run sudo su, if it did not make sure to run ``sudo su`` as well as activate the environment using ``sudo su``
 
