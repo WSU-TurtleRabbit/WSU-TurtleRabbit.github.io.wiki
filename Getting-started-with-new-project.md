@@ -1,5 +1,7 @@
 # work in progress
 
+# Testing moteus controller and motor
+
 This guide will explain the basics on setting up a raspberry pi 4 with a moteus controller and the mjbots pi3hat.
 
 ### Used products
@@ -36,7 +38,6 @@ Now the last step is to connect the wires and fix the pi3hat onto the raspberry 
 <p align="center">
       <img src="https://github.com/user-attachments/assets/7a9d60c4-60d1-4015-92c5-cf368e0f746a" alt="drawing" width="600" height="400"/>
 </p>
-
 
 ### software setup
 For the image on the raspberry pi, here the generic Raspberry pi Os (64-bit) with desktop is used, and is flashed onto an sd card.
@@ -86,12 +87,14 @@ This will run the motor, at a velocity of 2 revolutions per second. To stop the 
 
 # Set up of Robot
 
-After connecting 4 motors to its controller, they can be attached to the motor controller mount. This is then attached to the base plate.....(continue later)
+# hardware side
 
-## Software things
+After soldering 4 motors to it's controller, they can be attached to the motor controller mounts, with the magnet mounts for the encoder. This is then attached to the base plate.  .....(continue later)
 
-make a fresh flash of rpi os on an sd card and insert in to your rpi4.
-Then before updating and upgrade the os clone the robot client repo from here https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025 to clone the specific dev-2025 branch use this command 
+## Software side
+
+Make a fresh flash of the latest rpi os on an sd card and insert it on to your rpi4.
+Then before updating and upgrade the pi, clone the robot-client repo from here https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025 to clone the specific dev-2025 branch use this command 
 ``git clone -b dev-2025 https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025``
 
 Then give permission to run the file and run the command with sudo privileges 
@@ -128,8 +131,8 @@ This will rotate the motor and calibrate and can take up to 5 minutes.
 
 Once it is calibrated, the Test.py can be run to see all of the motors turn and output its data.
 
-To run the run.py I had to modify the code, adding __init__.py to the dummy folder as well as adding this to the beginning of the run.py file. you can do this if you face any error with module not being found
+<!-- To run the run.py I had to modify the code, adding __init__.py to the dummy folder as well as adding this to the beginning of the run.py file. you can do this if you face any error with module not being found
 `import sys
 import os
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), 'src')))`
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), 'src')))`-->
 
