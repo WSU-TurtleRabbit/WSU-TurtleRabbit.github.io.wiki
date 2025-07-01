@@ -87,9 +87,26 @@ This will run the motor, at a velocity of 2 revolutions per second. To stop the 
 
 # Set up of Robot
 
+This guide will document the steps to create a full robot, including the hardware and software parts.
+
 # hardware side
 
-After soldering 4 motors to it's controller, they can be attached to the motor controller mounts, with the magnet mounts for the encoder. This is then attached to the base plate.  .....(continue later)
+### Used products
+- Tarot 4008 Martin BLDC Motor (18N/24 Pole 330 KV)    x 4
+- moteus r4.11 controller                              x 4
+- mjbots pi3hat r4.5                                   x 1   
+- raspberry pi 4                                       x 1
+- mjbots power dist r4.5b                              x 1
+- bearings to make wheels
+- alluminium for the base plate, mid plate, motor mounts, wheel chassis
+- Lipo battery and charger 
+
+## Setup 
+### making of omnidirectional wheels
+The exact parts can be found from the cad model.
+This requires the two covers of each wheel to be milled from metal. The wheel chassis is 3d printed from PETG. Each of the small wheels on the omnidirectional wheels are made from two bearings, a dowel pin, two washers and 2 X rings. The parts are put together and screwed in with glue so they do not come undone from the vibration.
+
+After soldering 4 motors to it's controller, they can be attached to the motor controller mounts, with the magnet mounts for the encoder. These wheels are then attached to the motors.
 
 ## Software side
 
@@ -130,6 +147,20 @@ Once this has been setup, the calibrate bash script can be run, to calibrate all
 This will rotate the motor and calibrate and can take up to 5 minutes.
 
 Once it is calibrated, the Test.py can be run to see all of the motors turn and output its data.
+
+A modification to the Test.py can be made so that it stops properly after a set amount of steps.
+Find the while loop and modify it to this  
+
+`step = 0` 
+
+`while step < 1000:`  
+
+`step = step + 1`
+
+Outside of the while loop at the end, add this to smoothly stop the motor
+
+
+`await transport.cycle([x.make_stop() for x in servos.values()])`
 
 <!-- To run the run.py I had to modify the code, adding __init__.py to the dummy folder as well as adding this to the beginning of the run.py file. you can do this if you face any error with module not being found
 `import sys
