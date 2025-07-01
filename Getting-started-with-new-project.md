@@ -16,21 +16,20 @@ The first step is to create the power and CAN cables.
 
 For the power cables, two female XT30 connectors must be used. For the current setup, with the use of a lab power supply to power the motor, the XT30 power cables have been connected to a 2.5 mm pin plug, suitable for the lab power supply. Make sure of the polarity, the connectors have the polarity written on them.
 
-For the CAN cables. Three different coloured wires must be stripped and crimped using a crimping tool and the provided crimps. make sure to not crimp the part where the wire will later be inserted. Also make sure to use a crimping tool that is suitable. It should be specified for a JST ph3 2mm crimps. This YouTube video from the channel Teaching tech can be helpful https://www.youtube.com/watch?app=desktop&v=GZOh1NzqzzU&list=WL&index=7&t=452s . An example can be seen in the picture below.
+For the CAN cables. Three different coloured wires must be stripped and crimped using a crimping tool and the provided crimps. make sure to not crimp the part where the wire will later be inserted. Also make sure to use a crimping tool that is suitable. It should be specified for a JST ph3 2mm crimps. This YouTube [video](https://www.youtube.com/watch?app=desktop&v=GZOh1NzqzzU&list=WL&index=7&t=452s) from the channel Teaching tech can be helpful. An example can be seen in the picture below.
 
 <p align="center" transform: rotate(45deg)>
   <img src="https://github.com/user-attachments/assets/68341b45-0979-4dca-9718-e579adb3c72e" alt="drawing" width="300" height="400"/>
 </p>
 
-Now the motor must be soldered to the motor controller. This video from mjbot will be helpful for soldering. https://www.youtube.com/watch?v=dbV0jIN8Ay4
+Now the motor must be soldered to the motor controller. This [video](https://www.youtube.com/watch?v=dbV0jIN8Ay4) from mjbot will be helpful for soldering.
 
 For the controller to recognize the position of the motor, it uses a magnetic encoder on the back of the controller. To assist in this, the provided magnet is attached to the motor using a special 3d printed bracket. To connect the magnet holder to the motor a 3 x 5 mm screw must be used with a flushed head. To hold the motor and controller together, a 3d printed stand is used. The link for the Onshape CAD files for all of it are given below.
 
-Magnet holder -
-https://cad.onshape.com/documents/2e153ed681eebdaaf7d8b251/w/812046ec1f7423f1131365f5/e/11d4fae96f4f657fb80e7d1d?renderMode=0&uiState=678a451ea83d3e71e8c5b4d5
+[Magnet holder](https://cad.onshape.com/documents/2e153ed681eebdaaf7d8b251/w/812046ec1f7423f1131365f5/e/11d4fae96f4f657fb80e7d1d?renderMode=0&uiState=678a451ea83d3e71e8c5b4d5)
 
-Motor and Moteus controller holder (edited from mjbots)-
-https://cad.onshape.com/documents/851867438a32ccbffa986610/w/7df0f64bb0e89a69220c79dc/e/2511706e4b5a8bb98b24bf8b?renderMode=0&uiState=678a4575d14a07639b77bab8
+[Motor and Moteus controller stand](https://cad.onshape.com/documents/851867438a32ccbffa986610/w/7df0f64bb0e89a69220c79dc/e/2511706e4b5a8bb98b24bf8b?renderMode=0&uiState=678a4575d14a07639b77bab8) (edited from mjbots)
+
 
 
 Now the last step is to connect the wires and fix the pi3hat onto the raspberry pi 4, like shown in the picture.
@@ -111,7 +110,7 @@ After soldering 4 motors to it's controller, they can be attached to the motor c
 ## Software side
 
 Make a fresh flash of the latest rpi os on an sd card and insert it on to your rpi4.
-Then before updating and upgrade the pi, clone the robot-client repo from here https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025 to clone the specific dev-2025 branch use this command 
+Then before updating and upgrade the pi, clone the robot-client repo from [here](https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025) to clone the specific dev-2025 branch use this command 
 ``git clone -b dev-2025 https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025``
 
 Then give permission to run the file and run the command with sudo privileges 
@@ -130,7 +129,8 @@ as well as activate the environment using
 
 The moteus commands from before should also be available now.
 
-The next step is to change the id's of all of the motors individually. The best way to do this is to connect on of the controller to the pi3hat on JC1 and run the following commands. (https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Motor-Calibration#step-31-change-id-of-the-moteus-motor)
+The next step is to change the id's of all of the motors individually. The best way to do this is to connect on of the controller to the pi3hat on JC1 and run the following commands. More information can be found [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Motor-Calibration#step-31-change-id-of-the-moteus-motor) 
+
 First enter the console and change the id of the motor controller from its default 1 to 2.
 `moteus_tool -c`
 `conf set id.id 2`
