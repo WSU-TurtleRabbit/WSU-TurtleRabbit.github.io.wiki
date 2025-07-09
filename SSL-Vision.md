@@ -104,7 +104,7 @@ It seem to detects balls everywhere. Try to increase the min_blob_area so not ev
 - Stop the image capture and change settings
 - If the program has crashed because of it and crashes every time you try to restart it try to open it not with ```./bin/vision -s``` but with ```./bin/vision```. Not it is not capturing and you can change the resolution and frame rate
 
-### Thesholding looks good but no robots are detected
+### Thresholding looks good but no robots are detected
 Increase the max maker area. This is the marker area in pixels. When the resolution of the image increases the number of pixels of the markers increases aswell. You can find the setting for the max marker area at "Global/Robot Detection/ Pattern/ Center Marker Setting". For Zed2 a max width and height of 500 pixels and a max area of 1000 pixels seems to work. 
 
 ### The client field GUI field does not match the real positions
