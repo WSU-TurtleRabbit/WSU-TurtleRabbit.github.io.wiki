@@ -107,7 +107,26 @@ This requires the two covers of each wheel to be milled from metal. The wheel ch
 
 After soldering 4 motors to it's controller, they can be attached to the motor controller mounts, with the magnet mounts for the encoder. These wheels are then attached to the motors.
 
-## Software side
+It should look something like this
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f76e24f4-0140-4f29-8b8c-3e17d5d65d1e" alt="drawing" width="650" height="800"/>
+</p>
+
+## Electrical design of kicker
+current schematic of solenoid charger for the kicker module
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/aa964377-696d-41ab-b7f7-b70d99313f78" alt="drawing" width="800" height="550"/>
+</p>
+
+### working of charger
+The 22v battery charges the inductor and when the inductor is disconnected by the mosfet, the sudden change in current, causes the inductor to pruduce a high voltage, which is stored in the capacitor. The mosfet is sitched rappidly, thereby increasing the voltage to 200v. This forms a simple boost ciruit. Once the capacitor is charged, The second mosfet connects the capacitor to the solenoid to fire it.
+
+### component specifications
+
+
+
+# Software side
 
 Make a fresh flash of the latest rpi os on an sd card and insert it on to your rpi4.
 Then before updating and upgrade the pi, clone the robot-client repo from [here](https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025) to clone the specific dev-2025 branch use this command 
