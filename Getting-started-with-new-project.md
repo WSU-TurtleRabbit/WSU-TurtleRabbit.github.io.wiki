@@ -122,7 +122,9 @@ current schematic of solenoid charger for the kicker module
 ### working of charger
 The 22v battery charges the inductor and when the inductor is disconnected by the mosfet, the sudden change in current, causes the inductor to pruduce a high voltage, which is stored in the capacitor. The mosfet is sitched rappidly, thereby increasing the voltage to 200v. This forms a simple boost ciruit. Once the capacitor is charged, The second mosfet connects the capacitor to the solenoid to fire it.
 
-### component specifications
+### component choices
+inductor - 200 uH, 4.6A  -  https://www.mouser.de/ProductDetail/Bel-Signal-Transformer/HTTI-100-4.6?qs=olJun0bQHM%252B8IJlonsm%2Fag%3D%3D
+main capacitor - 250v, 1800uF - https://www.mouser.de/ProductDetail/Chemi-Con/EKMR251VSN182MA45S?qs=sGAEpiMZZMvwFf0viD3Y3Yzp2S1fAIX71519I8HmpXs%3D
 
 
 
