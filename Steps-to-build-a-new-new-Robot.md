@@ -19,7 +19,7 @@ For the power cables, two female XT30 connectors must be used. For the current s
 For the CAN cables. Three different coloured wires must be stripped and crimped using a crimping tool and the provided crimps. make sure to not crimp the part where the wire will later be inserted. Also make sure to use a crimping tool that is suitable. It should be specified for a JST ph3 2mm crimps. This YouTube [video](https://www.youtube.com/watch?app=desktop&v=GZOh1NzqzzU&list=WL&index=7&t=452s) from the channel Teaching tech can be helpful. An example can be seen in the picture below.
 
 <p align="center" transform: rotate(45deg)>
-  <img src="https://github.com/user-attachments/assets/68341b45-0979-4dca-9718-e579adb3c72e" alt="drawing" width="300" height="400"/>
+  <img src="https://github.com/user-attachments/assets/68341b45-0979-4dca-9718-e579adb3c72e" alt="drawing" width="200" height="300"/>
 </p>
 
 Now the motor must be soldered to the motor controller. This [video](https://www.youtube.com/watch?v=dbV0jIN8Ay4) from mjbot will be helpful for soldering.
@@ -109,23 +109,26 @@ After soldering 4 motors to it's controller, they can be attached to the motor c
 
 It should look something like this
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f76e24f4-0140-4f29-8b8c-3e17d5d65d1e" alt="drawing" width="650" height="800"/>
+  <img src="https://github.com/user-attachments/assets/f76e24f4-0140-4f29-8b8c-3e17d5d65d1e" alt="drawing" width="550" height="600"/>
 </p>
 
-## Electrical design of kicker
-current schematic of solenoid charger for the kicker module
+## Electrical design of kicker circuit
+Reverted to using a similar setup with boost circuit ordered from outside connected using a PCB which connects the microcontroller and adds a mosfet and gate driver, as well as some safety circuit like bleeding resistors and tvs diode to hard limit the capacitor.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/aa964377-696d-41ab-b7f7-b70d99313f78" alt="drawing" width="800" height="550"/>
+  <img src="https://github.com/user-attachments/assets/ef399392-d64c-4320-acc2-f6bb8ab27160" alt="drawing" width="275" height="400"/>
+<img src="https://github.com/user-attachments/assets/2813df62-db4f-4771-8b0c-4987b9e24375" alt="drawing" width="582" height="400"/>
 </p>
 
-### working of charger
-The 22v battery charges the inductor and when the inductor is disconnected by the mosfet, the sudden change in current, causes the inductor to pruduce a high voltage, which is stored in the capacitor. The mosfet is sitched rappidly, thereby increasing the voltage to 200v. This forms a simple boost ciruit. Once the capacitor is charged, The second mosfet connects the capacitor to the solenoid to fire it.
 
-### component choices
-inductor - 200 uH, 4.6A  -  https://www.mouser.de/ProductDetail/Bel-Signal-Transformer/HTTI-100-4.6?qs=olJun0bQHM%252B8IJlonsm%2Fag%3D%3D
-main capacitor - 250v, 1800uF - https://www.mouser.de/ProductDetail/Chemi-Con/EKMR251VSN182MA45S?qs=sGAEpiMZZMvwFf0viD3Y3Yzp2S1fAIX71519I8HmpXs%3D
+### Explanation of PCB
+The PCB mimics the connection and shape of the boost module so it can be easily mounted on top and connected with wires. The PCB contains a fuse (F2) as well as an in rush current limiter (R5 )as protection. The 250v 1800uF capacitor (CN4) is connected in parallel to TVS diode (SM15T200A) limiting the voltage to 200v, The capacitor is also connected to two 15k ohm resistors (R1 and R2) to bleed the capacitor for safety. A voltage divider of 580kohm to 13k ohm is present to read the voltage of the capacitor to add in the future a variable boost voltage with the help of a digital potentiometer (x9c503s). 
 
+A 200v mosfet (Q2) connects the capacitor to the solenoid (CN5) with the help of a gate driver (U4).
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cce78014-8b84-475c-be25-3b55f3a77d28" alt="drawing" width="300" height="200"/>
+</p>
 
 
 # Software side
