@@ -160,8 +160,10 @@ First enter the console and change the id of the motor controller from its defau
 `conf set id.id 2`
 You will not get an OK here, press ctrl + C and then enter.
 
-Enter the console again to write the changes 
+Enter the console again to write the changes and remove the limits so you can control the motor
 `moteus_tool -c`
+`conf set servopos.position_min nan`
+`conf set servopos.position_max nan`
 `conf write`
 then press ctrl + c and then enter.
 
