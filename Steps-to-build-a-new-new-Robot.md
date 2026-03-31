@@ -134,6 +134,8 @@ A 200v mosfet (Q2) connects the capacitor to the solenoid (CN5) with the help of
 # Software side
 
 Make a fresh flash of the latest rpi os on an sd card and insert it on to your rpi4.
+The username for all robots are pi and the hostname for the robots are robot1, till robot 6, and can be connected using `ssh pi@robot1.local`. The password is "raspi"
+
 Then before updating and upgrade the pi, clone the robot-client repo from [here](https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025) to clone the specific dev-2025 branch use this command 
 ``git clone -b dev-2025 https://github.com/WSU-TurtleRabbit/robot-client/tree/dev-2025``
 
@@ -152,6 +154,8 @@ as well as activate the environment using
 ``activate_venv``
 
 The moteus commands from before should also be available now.
+
+Always remember to be in super user using `super su` and being in the environment using `source moteus_venv_bin_activate`
 
 The next step is to change the id's of all of the motors individually. The best way to do this is to connect on of the controller to the pi3hat on JC1 and run the following commands. More information can be found [here](https://github.com/WSU-TurtleRabbit/WSU-TurtleRabbit.github.io/wiki/Motor-Calibration#step-31-change-id-of-the-moteus-motor) 
 
